@@ -1,0 +1,82 @@
+name: Link check
+
+on:
+  schedule:
+    # Every Sunday at 03:00 UTC (06:00 KSA)
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/resources.json"
+      - "scripts/check_links.py"
+      - ".github/workflows/link-check.yml"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    name: Check every resource link
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check links
+        id: check
+        continue-on-error: true
+        run: python scripts/check_links.py --fail-on-broken
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: reports/
+          retention-days: 90
+
+      - name: Add job summary
+        if: always()
+        run: cat reports/link-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update issue
+        if: steps.check.outcome == 'failure'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- link-check -->';
+            const report = fs.readFileSync('reports/link-report.md', 'utf8');
+            const body = `${marker}\n${report}\n\n_آخر تحديث: ${new Date().toISOString()}_`;
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: 'broken-links' });
+            } catch (e) {
+              await github.rest.issues.createLabel({
+                owner, repo, name: 'broken-links', color: 'b60205',
+                description: 'روابط مكسورة اكتشفها الفحص الآلي'
+              });
+            }
+
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', labels: 'broken-links', per_page: 5
+            });
+
+            if (issues.length > 0) {
+              await github.rest.issues.createComment({
+                owner, repo, issue_number: issues[0].number, body
+              });
+            } else {
+              await github.rest.issues.create({
+                owner, repo,
+                title: 'روابط مكسورة — تقرير آلي',
+                body,
+                labels: ['broken-links']
+              });
+            }

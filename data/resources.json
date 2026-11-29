@@ -1,0 +1,1884 @@
+{
+  "meta": {
+    "name_ar": "موارد التصميم العربية",
+    "name_en": "Awesome Arabic Design",
+    "repo": "almahers/awesome-arabic-design",
+    "site": "https://almahers.github.io/awesome-arabic-design/",
+    "updated": "2026-11-29",
+    "version": "1.0.0",
+    "license": "MIT",
+    "count_sections": 14,
+    "count_items": 163
+  },
+  "categories": [
+    {
+      "id": "fonts",
+      "ar": "الخطوط العربية",
+      "en": "Arabic Fonts",
+      "desc": "خطوط عربية مفتوحة وتجارية، من النسخ التقليدي إلى خطوط الواجهات الحديثة.",
+      "items": [
+        {
+          "name": "Google Fonts — Arabic",
+          "url": "https://fonts.google.com/?script=Arab",
+          "desc": "مكتبة Google مع فلتر خاص بالخط العربي: 58 عائلة عربية، كلها مفتوحة المصدر.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "Google's font library filtered to Arabic — 58 open-source families."
+        },
+        {
+          "name": "خطوط مجمع الملك فهد",
+          "url": "https://fonts.qurancomplex.gov.sa/fonts",
+          "desc": "خطوط المجمع بالمدينة المنورة: رسم عثماني، نسخ، كوفي، وخطوط مخصصة للشاشات.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "Quran Complex fonts: Uthmanic script, Naskh, Kufi and screen-optimised faces."
+        },
+        {
+          "name": "Amiri",
+          "url": "https://github.com/aliftype/amiri",
+          "desc": "نسخ كلاسيكي مفتوح للكتب والنصوص المطولة، بجودة طباعة عالية.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "An open Naskh revival for books and long-form text, with excellent print quality."
+        },
+        {
+          "name": "Noto Arabic",
+          "url": "https://github.com/notofonts/arabic",
+          "desc": "عائلات Noto Sans وKufi وNaskh العربية من Google، بتغطية واسعة للرموز.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "Google's Noto Sans, Kufi and Naskh Arabic families with broad symbol coverage."
+        },
+        {
+          "name": "IBM Plex Sans Arabic",
+          "url": "https://github.com/IBM/plex",
+          "desc": "خط واجهات من IBM يوازن بين العربية واللاتينية، ومصمم للشاشات.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "IBM's bilingual Arabic/Latin UI family, designed for screens."
+        },
+        {
+          "name": "Cairo",
+          "url": "https://fonts.google.com/specimen/Cairo",
+          "desc": "خط Sans عصري شائع للواجهات، بأوزان متعددة ودعم لاتيني متناسق.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A popular modern sans for interfaces, with multiple weights and Latin support."
+        },
+        {
+          "name": "Tajawal",
+          "url": "https://github.com/googlefonts/tajawal",
+          "desc": "خط هندسي حديث من Boutros، مناسب للعناوين والواجهات الرقمية.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "A geometric Arabic/Latin family by Boutros, built for headings and UI."
+        },
+        {
+          "name": "Almarai",
+          "url": "https://fonts.google.com/specimen/Almarai",
+          "desc": "خط واجهات من Boutros، بسيط وواضح حتى في الأحجام الصغيرة.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A clean Boutros UI face that stays legible at small sizes."
+        },
+        {
+          "name": "Rubik",
+          "url": "https://fonts.google.com/specimen/Rubik",
+          "desc": "عائلة Sans مرنة تدعم العربية واللاتينية، ممتازة للعناوين والواجهات.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A versatile sans covering Arabic and Latin — strong for headlines and UI."
+        },
+        {
+          "name": "Readex Pro",
+          "url": "https://fonts.google.com/specimen/Readex+Pro",
+          "desc": "خط متغير (Variable) للقراءة الطويلة، يدعم العربية بأوزان متصلة.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A variable Arabic/Latin family tuned for long-form reading."
+        },
+        {
+          "name": "Scheherazade New",
+          "url": "https://software.sil.org/scheherazade/",
+          "desc": "نسخ تقليدي من SIL يغطي الحروف العربية النادرة والتشكيل الكامل.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "SIL's traditional Naskh with rare Arabic letters and full vocalisation."
+        },
+        {
+          "name": "El Messiri",
+          "url": "https://github.com/Gue3bara/El-Messiri",
+          "desc": "خط عرض عربي بلمسة منحنية، مناسب للعناوين والهوية البصرية.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "A curvy Arabic display face for headlines and brand identities."
+        },
+        {
+          "name": "Aref Ruqaa",
+          "url": "https://fonts.google.com/specimen/Aref+Ruqaa",
+          "desc": "خط رقعة بلمسة يدوية، للعناوين القصيرة والتصاميم التراثية.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A Ruqaa-style display face with a hand-drawn feel."
+        },
+        {
+          "name": "Reem Kufi",
+          "url": "https://fonts.google.com/specimen/Reem+Kufi",
+          "desc": "كوفي هندسي حديث للعناوين والشعارات، بأوزان متعددة.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "A modern geometric Kufi for headlines and logos."
+        },
+        {
+          "name": "Vazirmatn",
+          "url": "https://github.com/rastikerdar/vazirmatn",
+          "desc": "خط واجهات متغير يدعم العربية والفارسية، ومريح للنصوص الطويلة.",
+          "tags": [
+            "ar",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "A variable Arabic/Persian UI family, comfortable for long text."
+        },
+        {
+          "name": "Fontsource",
+          "url": "https://fontsource.org/",
+          "desc": "استضافة ذاتية للخطوط عبر npm، مع حزم جاهزة للخطوط العربية.",
+          "tags": [
+            "global",
+            "free",
+            "code",
+            "fonts"
+          ],
+          "desc_en": "Self-host open fonts via npm, including Arabic subsets."
+        },
+        {
+          "name": "29LT",
+          "url": "https://29lt.com/",
+          "desc": "مكتب خطوط عربية معاصرة؛ أعمال احترافية وعينات مجانية للتجربة.",
+          "tags": [
+            "ar",
+            "paid",
+            "fonts"
+          ],
+          "desc_en": "A contemporary Arabic type foundry; commercial faces with free trials."
+        },
+        {
+          "name": "TPTQ Arabic",
+          "url": "https://www.tptq-arabic.com/",
+          "desc": "مكتبة خطوط عربية معاصرة بجودة تحريرية عالية.",
+          "tags": [
+            "ar",
+            "paid",
+            "fonts"
+          ],
+          "desc_en": "A high-craft contemporary Arabic type foundry."
+        },
+        {
+          "name": "Khatt Foundation",
+          "url": "https://khtt.org/",
+          "desc": "أبحاث ومشاريع ومبادرات في الطباعة العربية وتصميم الحروف.",
+          "tags": [
+            "ar",
+            "free",
+            "fonts"
+          ],
+          "desc_en": "Research, projects and initiatives on Arabic typography and type design."
+        }
+      ],
+      "desc_en": "Open and commercial Arabic typefaces, from traditional Naskh to modern UI families."
+    },
+    {
+      "id": "type-tools",
+      "ar": "أدوات الخط والطباعة",
+      "en": "Typography & Type Tools",
+      "desc": "أدوات فحص الخطوط وتقسيمها وتوليد النصوص التجريبية.",
+      "items": [
+        {
+          "name": "Fontdrop",
+          "url": "https://fontdrop.info/",
+          "desc": "افحص ملف الخط: الجداول والحروف وميزات OpenType، ومهم لفحص تشكيل العربية.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Inspect a font's tables, glyphs and OpenType features — useful for Arabic shaping."
+        },
+        {
+          "name": "Wudooh",
+          "url": "https://wudooh.app/",
+          "desc": "إضافة متصفح تزيد وضوح الخط العربي على المواقع التي تستخدم خطوطًا رقيقة.",
+          "tags": [
+            "ar",
+            "free",
+            "tool"
+          ],
+          "desc_en": "A browser extension that improves Arabic text clarity on thin-font sites."
+        },
+        {
+          "name": "FontForge",
+          "url": "https://fontforge.org/",
+          "desc": "برنامج مفتوح المصدر لتحرير الخطوط وصناعتها من الصفر.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "An open-source editor for drawing and producing fonts."
+        },
+        {
+          "name": "FontTools",
+          "url": "https://github.com/fonttools/fonttools",
+          "desc": "مكتبة Python لتعديل الخطوط وتقسيمها (subsetting) آليًا.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "A Python library for editing, subsetting and inspecting fonts."
+        },
+        {
+          "name": "glyphhanger",
+          "url": "https://github.com/filamentgroup/glyphhanger",
+          "desc": "يستخرج الحروف المستخدمة فعليًا في موقعك لتقسيم الخط وتقليل حجمه.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Extract the characters a site actually uses and subset fonts accordingly."
+        },
+        {
+          "name": "subfont",
+          "url": "https://github.com/Munter/subfont",
+          "desc": "تقسيم تلقائي للخطوط حسب الصفحة؛ مفيد للخطوط العربية الثقيلة.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Automatic per-page font subsetting; useful for heavy Arabic families."
+        },
+        {
+          "name": "Font Flipper",
+          "url": "https://fontflipper.com/",
+          "desc": "جرّب مئات خطوط Google على تصميمك مباشرة قبل التحميل.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Preview hundreds of Google Fonts on your own design before downloading."
+        },
+        {
+          "name": "Fontjoy",
+          "url": "https://fontjoy.com/",
+          "desc": "توليد اقتراحات توافق بين الخطوط اللاتينية؛ استخدمه كنقطة بداية.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Generate font pairings (Latin); a starting point, not an Arabic pairing tool."
+        },
+        {
+          "name": "Fontpair",
+          "url": "https://fontpair.co/",
+          "desc": "أزواج خطوط Google منسجمة، مع أمثلة مباشرة.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Curated Google Font pairings with live examples (Latin)."
+        },
+        {
+          "name": "Typescale",
+          "url": "https://typescale.com/",
+          "desc": "احسب مقياس أحجام النص والمسافات الطباعية لموقعك.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Build a type scale and spacing system for your site."
+        },
+        {
+          "name": "Google Fonts Knowledge",
+          "url": "https://fonts.google.com/knowledge",
+          "desc": "أدلة ومقالات طباعية، منها مواد عن الخط العربي وسلوكه على الشاشة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Typography guides and articles, including Arabic script material."
+        },
+        {
+          "name": "Aripsum",
+          "url": "https://github.com/housamz/aripsum",
+          "desc": "مولّد نص عربي عشوائي لاختبار التصميم بدل Lorem Ipsum اللاتيني.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Generate random Arabic placeholder text instead of Latin Lorem Ipsum."
+        },
+        {
+          "name": "Arabic Keyboard",
+          "url": "https://arabic-keyboard.org/",
+          "desc": "لوحة مفاتيح عربية على الإنترنت للكتابة والنسخ السريع.",
+          "tags": [
+            "ar",
+            "free",
+            "tool"
+          ],
+          "desc_en": "An online Arabic keyboard for quick typing and copying."
+        },
+        {
+          "name": "Yamli",
+          "url": "https://yamli.com/",
+          "desc": "اكتب العربية بحروف لاتينية (Arabizi) وحوّلها فورًا.",
+          "tags": [
+            "ar",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Type Arabic in Latin letters (Arabizi) and convert it instantly."
+        }
+      ],
+      "desc_en": "Inspect, subset and test fonts, and generate Arabic placeholder copy."
+    },
+    {
+      "id": "colors",
+      "ar": "الألوان والتباين",
+      "en": "Colors & Contrast",
+      "desc": "لوحات ألوان وتدرجات وأدوات فحص التباين.",
+      "items": [
+        {
+          "name": "Coolors",
+          "url": "https://coolors.co/",
+          "desc": "مولّد لوحات ألوان سريع مع قفل الألوان وتصدير بصيغ متعددة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A fast palette generator with locking, shades and multiple export formats."
+        },
+        {
+          "name": "Color Hunt",
+          "url": "https://colorhunt.co/",
+          "desc": "آلاف اللوحات المنتقاة يدويًا، مرتبة حسب الاتجاه.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Thousands of hand-picked palettes, sorted by trend."
+        },
+        {
+          "name": "Happy Hues",
+          "url": "https://www.happyhues.co/",
+          "desc": "لوحات جاهزة مع أمثلة تطبيق حقيقية على صفحة كاملة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Ready palettes shown in a real page context, not just swatches."
+        },
+        {
+          "name": "Realtime Colors",
+          "url": "https://realtimecolors.com/",
+          "desc": "جرّب الألوان والخطوط على صفحة كاملة قبل كتابة CSS.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Try colours and fonts on a full page before writing CSS."
+        },
+        {
+          "name": "Radix Colors",
+          "url": "https://www.radix-ui.com/colors",
+          "desc": "مقاييس ألوان بعشرات الدرجات، مصممة لتباين واضح في الوضعين.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Accessible colour scales with light/dark steps and alpha variants."
+        },
+        {
+          "name": "Open Color",
+          "url": "https://yeun.github.io/open-color/",
+          "desc": "لوحة ألوان مفتوحة بسيطة ومنسجمة، جاهزة للمتغيرات.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "A small, harmonious open-source colour palette for variables."
+        },
+        {
+          "name": "UI Colors",
+          "url": "https://uicolors.app/create",
+          "desc": "يولّد تدرجات Tailwind كاملة من أي لون أساسي.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Generate full Tailwind colour scales from any base colour."
+        },
+        {
+          "name": "WebAIM Contrast Checker",
+          "url": "https://webaim.org/resources/contrastchecker/",
+          "desc": "تحقق من تباين النص والخلفية وفق معايير WCAG.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Check text/background contrast against WCAG thresholds."
+        },
+        {
+          "name": "Who Can Use",
+          "url": "https://www.whocanuse.com/",
+          "desc": "يعرض كيف يرى الألوان أصحاب أنواع ضعف الرؤية المختلفة.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "See how a colour pair looks with different types of colour vision deficiency."
+        },
+        {
+          "name": "Color Review",
+          "url": "https://color.review/",
+          "desc": "اختبر تباين الألوان وقابلية القراءة بصريًا.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Visually test contrast and readability of colour pairs."
+        },
+        {
+          "name": "WebGradients",
+          "url": "https://webgradients.com/",
+          "desc": "تدرجات CSS جاهزة للنسخ والاستخدام.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Ready-made CSS gradients you can copy."
+        },
+        {
+          "name": "Gradient Hunt",
+          "url": "https://gradienthunt.com/",
+          "desc": "آلاف التدرجات المصنفة مع معاينة مباشرة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Thousands of curated gradients with live previews."
+        },
+        {
+          "name": "uiGradients",
+          "url": "https://uigradients.com/",
+          "desc": "تدرجات جاهزة بتصدير CSS وTailwind.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Gradients with CSS and Tailwind export."
+        },
+        {
+          "name": "Viz Palette",
+          "url": "https://projects.susielu.com/viz-palette",
+          "desc": "اختبر لوحات الرسوم البيانية وإمكانية تمييز البيانات.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Test chart palettes for categorical and sequential readability."
+        }
+      ],
+      "desc_en": "Palettes, gradients and contrast checkers."
+    },
+    {
+      "id": "icons",
+      "ar": "الأيقونات",
+      "en": "Icons",
+      "desc": "أيقونات SVG وأنظمة أيقونات، مع مجموعات عربية وإسلامية.",
+      "items": [
+        {
+          "name": "Lucide",
+          "url": "https://lucide.dev/",
+          "desc": "أيقونات SVG مفتوحة ومتناسقة، متاحة لـ React وVue وغيرها.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Consistent open-source SVG icons for React, Vue and more."
+        },
+        {
+          "name": "Phosphor Icons",
+          "url": "https://phosphoricons.com/",
+          "desc": "9000+ أيقونة بستة أوزان، مناسبة لواجهات المنتجات.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "9000+ icons in six weights for product interfaces."
+        },
+        {
+          "name": "Heroicons",
+          "url": "https://heroicons.com/",
+          "desc": "أيقونات SVG من فريق Tailwind، بنمطي Outline وSolid.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "SVG icons from the Tailwind team, in outline and solid styles."
+        },
+        {
+          "name": "Tabler Icons",
+          "url": "https://tabler.io/icons",
+          "desc": "5000+ أيقونة شبكية قابلة للتخصيص والتحميل.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "5000+ customisable grid icons, available as packages."
+        },
+        {
+          "name": "Remix Icon",
+          "url": "https://remixicon.com/",
+          "desc": "نظام أيقونات محايد على شبكة 24px، بأسلوبي الخط والتعبئة.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "A neutral 24px icon system in line and fill styles."
+        },
+        {
+          "name": "Material Symbols",
+          "url": "https://fonts.google.com/icons",
+          "desc": "أيقونات Google الحديثة كخط متغير، مع تحكم في الوزن والملء.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Google's variable icon font with weight and fill controls."
+        },
+        {
+          "name": "Iconify",
+          "url": "https://iconify.design/",
+          "desc": "واجهة موحدة لآلاف مجموعات الأيقونات مع API ومكونات.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "One API and component set for thousands of icon collections."
+        },
+        {
+          "name": "Icônes",
+          "url": "https://icones.js.org/",
+          "desc": "متصفح سريع لمجموعات Iconify مع نسخ جاهز لكل إطار.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "A fast browser for Iconify sets with framework-ready copy."
+        },
+        {
+          "name": "Iconoir",
+          "url": "https://iconoir.com/",
+          "desc": "1500+ أيقونة خطية مفتوحة بأسلوب نظيف.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "1500+ clean open-source line icons."
+        },
+        {
+          "name": "SVG Repo",
+          "url": "https://www.svgrepo.com/",
+          "desc": "مئات الآلاف من ملفات SVG بتراخيص متنوعة؛ راجع الترخيص لكل أيقونة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Hundreds of thousands of SVGs under mixed licences — check each one."
+        },
+        {
+          "name": "Font Awesome",
+          "url": "https://fontawesome.com/",
+          "desc": "أشهر مكتبة أيقونات، مع مجموعة مجانية وأخرى مدفوعة.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "The best-known icon library; free and paid tiers."
+        },
+        {
+          "name": "Noun Project",
+          "url": "https://thenounproject.com/",
+          "desc": "ملايين الأيقونات من مجتمع عالمي، مجانية بشرط الإسناد.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Millions of community icons, free with attribution."
+        },
+        {
+          "name": "Salah Icons",
+          "url": "https://salahicons.com/",
+          "desc": "345 أيقونة إسلامية SVG و3D للصلاة والقرآن والحج، بترخيص CC BY 4.0.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "345 Islamic SVG and 3D icons for prayer, Quran and Hajj (CC BY 4.0)."
+        },
+        {
+          "name": "Islamicons",
+          "url": "https://islamicons.org/en",
+          "desc": "أيقونات إسلامية مفتوحة على شبكة 24px، للقرآن والصلاة والزكاة.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Open Islamic icons on a 24px grid for worship, Quran and finance."
+        },
+        {
+          "name": "Islamic Phrase Icons",
+          "url": "https://github.com/owaisalhashimi/Islamic-Phrase-Icons",
+          "desc": "أيقونات عبارات إسلامية (ﷺ، رضي الله عنه) جاهزة للويب.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Inline SVG icons for Islamic honorifics such as ﷺ."
+        }
+      ],
+      "desc_en": "SVG icon systems, including Arabic and Islamic sets."
+    },
+    {
+      "id": "media",
+      "ar": "الصور والفيديو والصوت",
+      "en": "Stock Media",
+      "desc": "صور وفيديو ومؤثرات مجانية، مع مداخل مخصصة للمحتوى العربي.",
+      "items": [
+        {
+          "name": "Unsplash",
+          "url": "https://unsplash.com/",
+          "desc": "صور عالية الجودة مجانية الاستخدام، بترخيص مرن.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "High-quality free photos under a permissive licence."
+        },
+        {
+          "name": "Pexels",
+          "url": "https://www.pexels.com/",
+          "desc": "صور وفيديو مجانية بترخيص مرن، مع بحث عربي.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free photos and video under a permissive licence, with Arabic search."
+        },
+        {
+          "name": "Pixabay",
+          "url": "https://pixabay.com/",
+          "desc": "صور وفيديو ورسوميات ومؤثرات مجانية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free photos, video, vectors and sound effects."
+        },
+        {
+          "name": "Openverse",
+          "url": "https://openverse.org/",
+          "desc": "محرك بحث للمحتوى المفتوح بتراخيص Creative Commons.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Search openly licensed media across Creative Commons sources."
+        },
+        {
+          "name": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/",
+          "desc": "ملايين الصور والوسائط الحرة، منها صور التراث الإسلامي والعربي.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Millions of free media files, including Islamic and Arab heritage."
+        },
+        {
+          "name": "The Met — Islamic Art",
+          "url": "https://www.metmuseum.org/art/collection/search?department=14",
+          "desc": "مجموعة الفن الإسلامي في متحف المتروبوليتان، وكثير منها ملك عام.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "The Met's Islamic art collection; many works are public domain."
+        },
+        {
+          "name": "Pattern in Islamic Art",
+          "url": "https://patterninislamicart.com/",
+          "desc": "أرشيف 5000+ صورة لأنماط وزخارف إسلامية عالية الجودة.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "An archive of 5000+ Islamic pattern and ornament images."
+        },
+        {
+          "name": "Smithsonian Open Access",
+          "url": "https://www.si.edu/openaccess",
+          "desc": "ملايين الصور والأصول المفتوحة بترخيص CC0.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Millions of CC0 images and assets from the Smithsonian."
+        },
+        {
+          "name": "Library of Congress — Free to Use",
+          "url": "https://www.loc.gov/free-to-use/",
+          "desc": "مجموعات مجانية الاستخدام من مكتبة الكونغرس.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free-to-use image sets from the Library of Congress."
+        },
+        {
+          "name": "Burst",
+          "url": "https://burst.shopify.com/",
+          "desc": "صور مجانية للمنتجات والتجارة الإلكترونية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free product and ecommerce photography by Shopify."
+        },
+        {
+          "name": "Kaboompics",
+          "url": "https://kaboompics.com/",
+          "desc": "صور مع لوحات ألوان مرافقة لكل صورة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free photos with matching colour palettes."
+        },
+        {
+          "name": "Coverr",
+          "url": "https://coverr.co/",
+          "desc": "فيديوهات خلفية مجانية للمواقع والصفحات.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free background videos for websites."
+        },
+        {
+          "name": "Mixkit",
+          "url": "https://mixkit.co/",
+          "desc": "فيديو وموسيقى ومؤثرات مجانية للفيديو.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free stock video, music and sound effects."
+        },
+        {
+          "name": "Freesound",
+          "url": "https://freesound.org/",
+          "desc": "مكتبة مؤثرات صوتية بتراخيص مفتوحة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A library of openly licensed sound effects."
+        },
+        {
+          "name": "Unsplash — Saudi Arabia",
+          "url": "https://unsplash.com/s/photos/saudi-arabia",
+          "desc": "مجموعة صور السعودية: مدن، صحراء، تراث، وحياة يومية.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Saudi Arabia photo collection: cities, desert, heritage, daily life."
+        },
+        {
+          "name": "Pexels — Middle East",
+          "url": "https://www.pexels.com/search/middle%20east/",
+          "desc": "صور الشرق الأوسط من Pexels.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Middle East photography on Pexels."
+        }
+      ],
+      "desc_en": "Free photos, video and sound, with entry points for Arab and Middle East content."
+    },
+    {
+      "id": "illustrations",
+      "ar": "الرسوم والتوضيحات",
+      "en": "Illustrations & 3D",
+      "desc": "رسوم وشخصيات ومشاهد ثلاثية الأبعاد قابلة للتخصيص.",
+      "items": [
+        {
+          "name": "unDraw",
+          "url": "https://undraw.co/",
+          "desc": "رسوم SVG قابلة لتغيير اللون، مفتوحة للاستخدام التجاري.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Colour-customisable open SVG illustrations for any idea."
+        },
+        {
+          "name": "Humaaans",
+          "url": "https://www.humaaans.com/",
+          "desc": "شخصيات قابلة للتركيب والتخصيص في Figma وSketch.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Mix-and-match character illustrations for Figma and Sketch."
+        },
+        {
+          "name": "Open Peeps",
+          "url": "https://www.openpeeps.com/",
+          "desc": "شخصيات مرسومة يدويًا قابلة للتخصيص والتركيب.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Hand-drawn character library you can remix."
+        },
+        {
+          "name": "Open Doodles",
+          "url": "https://www.opendoodles.com/",
+          "desc": "رسوم اسكتش مجانية بأسلوب عفوي.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free sketchy doodle illustrations."
+        },
+        {
+          "name": "DrawKit",
+          "url": "https://www.drawkit.com/",
+          "desc": "رسوم وأيقونات للمنتجات والشركات، مع خطة مجانية.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Illustrations and icons for products and startups, with a free tier."
+        },
+        {
+          "name": "Blush",
+          "url": "https://blush.design/",
+          "desc": "إنشاء تركيبات رسوم من مكتبات فنانين، مع خطة مجانية.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Build custom illustration scenes from artist libraries, with a free tier."
+        },
+        {
+          "name": "Storyset",
+          "url": "https://storyset.com/",
+          "desc": "رسوم قابلة للتخصيص والتحريك، مع ألوان وأنماط متعددة.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Customisable illustrations with animation and colour options."
+        },
+        {
+          "name": "IRA Design",
+          "url": "https://iradesign.io/",
+          "desc": "مولّد رسوم متدرجة قابلة للتعديل والتصدير.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Generate gradient illustrations and export them."
+        },
+        {
+          "name": "Popsy",
+          "url": "https://popsy.co/",
+          "desc": "رسوم حديثة للأعمال والمواقع.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Modern illustrations for businesses and websites."
+        },
+        {
+          "name": "3D Icons",
+          "url": "https://3dicons.co/",
+          "desc": "أيقونات 3D مجانية عالية الجودة للمنتجات.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "High-quality free 3D icons for products."
+        },
+        {
+          "name": "Shapefest",
+          "url": "https://shapefest.com/",
+          "desc": "آلاف الأشكال ثلاثية الأبعاد والرسوم الجاهزة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Thousands of 3D shapes and ready-made assets."
+        },
+        {
+          "name": "Spline",
+          "url": "https://spline.design/",
+          "desc": "تصميم مشاهد 3D تفاعلية وتصديرها للويب، مع خطة مجانية.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Design interactive 3D scenes and export them for the web; free tier."
+        },
+        {
+          "name": "Illlustrations",
+          "url": "https://illlustrations.co/",
+          "desc": "100 رسم متجهي مفتوح بأسلوب موحد.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "100 open vector illustrations in one consistent style."
+        }
+      ],
+      "desc_en": "Customisable illustrations, characters and 3D scenes."
+    },
+    {
+      "id": "ui",
+      "ar": "واجهات ومكتبات RTL",
+      "en": "RTL UI & Libraries",
+      "desc": "دعم RTL في أشهر أطر العمل، وكيتات Figma عربية جاهزة.",
+      "items": [
+        {
+          "name": "Bootstrap — RTL",
+          "url": "https://getbootstrap.com/docs/5.3/getting-started/rtl/",
+          "desc": "النسخة الرسمية RTL من Bootstrap 5، بديل مباشر للنسخة الإنجليزية.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "The official RTL build of Bootstrap 5 — a direct swap for the LTR CSS."
+        },
+        {
+          "name": "MUI — RTL",
+          "url": "https://mui.com/material-ui/customization/right-to-left/",
+          "desc": "دعم Material UI للاتجاه عبر stylis-plugin-rtl وإعداد الثيم.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Material UI's RTL guide using stylis-plugin-rtl and theme direction."
+        },
+        {
+          "name": "Ant Design — Direction",
+          "url": "https://ant.design/docs/react/i18n",
+          "desc": "تفعيل RTL في Ant Design عبر ConfigProvider.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Enable RTL in Ant Design through ConfigProvider."
+        },
+        {
+          "name": "Mantine — RTL",
+          "url": "https://mantine.dev/styles/rtl/",
+          "desc": "DirectionProvider ودعم كامل لمكونات Mantine.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "DirectionProvider and first-class RTL support across components."
+        },
+        {
+          "name": "Chakra UI v2 — RTL",
+          "url": "https://v2.chakra-ui.com/docs/styled-system/rtl-support",
+          "desc": "طريقة دعم RTL في Chakra v2 عبر stylis-plugin-rtl.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "RTL setup for Chakra v2 with stylis-plugin-rtl."
+        },
+        {
+          "name": "Vuetify — RTL",
+          "url": "https://vuetifyjs.com/en/features/rtl/",
+          "desc": "تفعيل RTL في Vuetify عبر اللغة أو إعداد الاتجاه.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Enable RTL in Vuetify through locale or direction settings."
+        },
+        {
+          "name": "shadcn/ui — RTL",
+          "url": "https://ui.shadcn.com/docs/rtl",
+          "desc": "دليل دعم الاتجاه في مكونات shadcn المبنية على Radix.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Direction handling for shadcn components built on Radix."
+        },
+        {
+          "name": "RTL Styling 101",
+          "url": "https://rtlstyling.com/",
+          "desc": "مرجع عملي شامل لأنماط RTL والخصائص المنطقية في CSS.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "A practical guide to RTL layouts and CSS logical properties."
+        },
+        {
+          "name": "RTLCSS",
+          "url": "https://rtlcss.com/",
+          "desc": "أداة تحويل CSS من LTR إلى RTL آليًا، مع دعم القيم والصور.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Convert LTR CSS to RTL automatically, including values and images."
+        },
+        {
+          "name": "Tailwind — RTL",
+          "url": "https://tailwindcss.com/docs/hover-focus-and-other-states#rtl-support",
+          "desc": "متغيرات rtl: وltr: مع الخصائص المنطقية ms/me/ps/pe.",
+          "tags": [
+            "ar",
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Use rtl:/ltr: variants with logical ms/me/ps/pe utilities."
+        },
+        {
+          "name": "Karoon RTL Kit",
+          "url": "https://www.figma.com/community/file/1698394041960849933",
+          "desc": "كيت Figma عربي/فارسي/إنجليزي: 17 مكونًا و10 قوالب وLucide كاملة.",
+          "tags": [
+            "ar",
+            "free",
+            "figma"
+          ],
+          "desc_en": "A Figma kit for Arabic/Persian/English: 17 components and 10 templates."
+        },
+        {
+          "name": "Wajha",
+          "url": "https://www.figma.com/community/file/1690813016952651844",
+          "desc": "قالب موقع شركات عربي RTL مبني على نظام تصميم ومتغيرات جاهزة.",
+          "tags": [
+            "ar",
+            "free",
+            "figma"
+          ],
+          "desc_en": "An Arabic RTL corporate site template built on a token-based system."
+        },
+        {
+          "name": "Flip UI",
+          "url": "https://www.figma.com/community/file/1547247832612935088",
+          "desc": "كيت Figma مجاني يدعم RTL وLTR بـ500+ مكون و800+ متغير.",
+          "tags": [
+            "ar",
+            "free",
+            "figma"
+          ],
+          "desc_en": "A free Figma kit with 500+ components and full RTL/LTR support."
+        },
+        {
+          "name": "Untitled UI",
+          "url": "https://www.untitledui.com/",
+          "desc": "أكبر كيت Figma مجاني، وأساس جيد للتوطين العربي.",
+          "tags": [
+            "global",
+            "freemium",
+            "figma"
+          ],
+          "desc_en": "The largest free Figma UI kit; a solid base for localisation."
+        },
+        {
+          "name": "shadcn/ui",
+          "url": "https://ui.shadcn.com/",
+          "desc": "مكونات قابلة للنسخ مبنية على Radix وTailwind، تتحكم في كودها بالكامل.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Copy-in React components built on Radix and Tailwind."
+        },
+        {
+          "name": "DaisyUI",
+          "url": "https://daisyui.com/",
+          "desc": "مكونات Tailwind جاهزة بأسماء دلالية وشروط عرض متعددة.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Tailwind components with semantic class names and themes."
+        },
+        {
+          "name": "Preline UI",
+          "url": "https://preline.co/",
+          "desc": "مكونات Tailwind مفتوحة مع أمثلة جاهزة.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Open Tailwind components with ready-made examples."
+        }
+      ],
+      "desc_en": "RTL support for major frameworks, plus ready-made Arabic Figma kits."
+    },
+    {
+      "id": "templates",
+      "ar": "قوالب ومكونات جاهزة",
+      "en": "Templates & Components",
+      "desc": "قوالب مواقع ومكونات واجهة قابلة للتعديل.",
+      "items": [
+        {
+          "name": "HTML5 UP",
+          "url": "https://html5up.net/",
+          "desc": "قوالب HTML/CSS متجاوبة مجانية بترخيص CC BY.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free responsive HTML/CSS templates under CC BY."
+        },
+        {
+          "name": "Start Bootstrap",
+          "url": "https://startbootstrap.com/",
+          "desc": "قوالب ومظلات Bootstrap مجانية للمواقع والمدونات.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free Bootstrap templates and themes for sites and blogs."
+        },
+        {
+          "name": "Cruip",
+          "url": "https://cruip.com/",
+          "desc": "قوالب Tailwind مجانية للمنتجات والشركات.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Free Tailwind templates for products and startups."
+        },
+        {
+          "name": "TemplateMo",
+          "url": "https://templatemo.com/",
+          "desc": "مئات القوالب المجانية بتصنيفات متنوعة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Hundreds of free website templates across categories."
+        },
+        {
+          "name": "Free Frontend",
+          "url": "https://freefrontend.com/",
+          "desc": "أكواد ومكونات HTML/CSS/JS جاهزة للنسخ.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Ready-to-copy HTML/CSS/JS snippets and components."
+        },
+        {
+          "name": "21st.dev",
+          "url": "https://21st.dev/",
+          "desc": "مكونات React/Tailwind عصرية من المجتمع.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Modern React/Tailwind components from the community."
+        },
+        {
+          "name": "Aceternity UI",
+          "url": "https://ui.aceternity.com/",
+          "desc": "مكونات React حركية بتأثيرات بصرية حديثة.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Animated React components with striking visual effects."
+        },
+        {
+          "name": "Magic UI",
+          "url": "https://magicui.design/",
+          "desc": "مكونات وحركات Tailwind جاهزة للمنتجات.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Tailwind components and animations for product pages."
+        }
+      ],
+      "desc_en": "Editable website templates and UI components."
+    },
+    {
+      "id": "tools",
+      "ar": "أدوات التصميم",
+      "en": "Design Tools",
+      "desc": "محررات وتوليدات بصرية تعمل في المتصفح.",
+      "items": [
+        {
+          "name": "Figma",
+          "url": "https://www.figma.com/",
+          "desc": "محرر التصميم التعاوني الأشهر، مع مجتمع ملفات ضخم.",
+          "tags": [
+            "global",
+            "freemium",
+            "tool"
+          ],
+          "desc_en": "The collaborative design standard, with a huge community file library."
+        },
+        {
+          "name": "Penpot",
+          "url": "https://penpot.app/",
+          "desc": "بديل مفتوح المصدر لـ Figma يعمل في المتصفح.",
+          "tags": [
+            "global",
+            "free",
+            "code",
+            "tool"
+          ],
+          "desc_en": "An open-source Figma alternative that runs in the browser."
+        },
+        {
+          "name": "Excalidraw",
+          "url": "https://excalidraw.com/",
+          "desc": "رسم مخططات وWireframes بأسلوب يدوي سريع.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Fast hand-drawn diagrams and wireframes."
+        },
+        {
+          "name": "Canva",
+          "url": "https://www.canva.com/",
+          "desc": "تصميم سريع للسوشيال والمطبوعات، مع خطة مجانية.",
+          "tags": [
+            "global",
+            "freemium",
+            "tool"
+          ],
+          "desc_en": "Quick design for social and print, with a free tier."
+        },
+        {
+          "name": "Photopea",
+          "url": "https://www.photopea.com/",
+          "desc": "بديل Photoshop في المتصفح يفتح PSD وAI.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "A browser Photoshop alternative that opens PSD and AI files."
+        },
+        {
+          "name": "Haikei",
+          "url": "https://haikei.app/",
+          "desc": "توليد خلفيات SVG: موجات، بقع، أنماط، وتدرجات.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Generate SVG backgrounds: waves, blobs, patterns and gradients."
+        },
+        {
+          "name": "Get Waves",
+          "url": "https://getwaves.io/",
+          "desc": "موجات SVG جاهزة للفواصل والأقسام.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Ready SVG wave dividers for sections."
+        },
+        {
+          "name": "CSS Gradient",
+          "url": "https://cssgradient.io/",
+          "desc": "بناء تدرجات CSS بصريًا ونسخ الكود.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Build CSS gradients visually and copy the code."
+        },
+        {
+          "name": "Neumorphism",
+          "url": "https://neumorphism.io/",
+          "desc": "توليد ظلال Neumorphism جاهزة للنسخ.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Generate soft neumorphic shadows."
+        },
+        {
+          "name": "Shadows Brumm",
+          "url": "https://shadows.brumm.af/",
+          "desc": "توليد ظلال ناعمة متعددة الطبقات.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Generate layered, natural-looking shadows."
+        },
+        {
+          "name": "CSS Grid Generator",
+          "url": "https://cssgrid-generator.netlify.app/",
+          "desc": "بناء شبكات CSS بسرعة مع كود جاهز.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Build CSS grids quickly with copyable code."
+        }
+      ],
+      "desc_en": "Editors and visual generators that run in the browser."
+    },
+    {
+      "id": "mockups",
+      "ar": "الموكبات والعروض",
+      "en": "Mockups",
+      "desc": "موكبات جاهزة لعرض التصاميم على الأجهزة والمطبوعات.",
+      "items": [
+        {
+          "name": "Mockup World",
+          "url": "https://www.mockupworld.co/",
+          "desc": "مكتبة كبيرة من الموكبات المجانية لكل الأجهزة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A large library of free device and print mockups."
+        },
+        {
+          "name": "Mockups Design",
+          "url": "https://mockups-design.com/",
+          "desc": "موكبات مجانية عالية الجودة للأجهزة والمطبوعات.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "High-quality free mockups for devices and print."
+        },
+        {
+          "name": "Pixeden",
+          "url": "https://www.pixeden.com/",
+          "desc": "موكبات وأصول تصميم، مع مجموعة مجانية.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Mockups and design assets, with a free section."
+        },
+        {
+          "name": "Figma Community",
+          "url": "https://www.figma.com/community",
+          "desc": "ملفات وموكبات وكيتات مجانية قابلة للنسخ والتعديل.",
+          "tags": [
+            "global",
+            "free",
+            "figma"
+          ],
+          "desc_en": "Free, remixable design files, mockups and kits."
+        }
+      ],
+      "desc_en": "Device and print mockups for presenting designs."
+    },
+    {
+      "id": "inspiration",
+      "ar": "الإلهام",
+      "en": "Inspiration",
+      "desc": "مواقع ومراجع لاستلهام الاتجاهات والتفاصيل.",
+      "items": [
+        {
+          "name": "Awwwards",
+          "url": "https://www.awwwards.com/",
+          "desc": "أفضل مواقع الويب من حيث التصميم والتجربة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "The best websites for design and experience."
+        },
+        {
+          "name": "Behance — Arabic Typography",
+          "url": "https://www.behance.net/search/projects?search=arabic%20typography",
+          "desc": "أعمال طباعة وغرافيك عربية من مصممين حول العالم.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Arabic type and graphic work from designers worldwide."
+        },
+        {
+          "name": "Dribbble — Arab",
+          "url": "https://dribbble.com/tags/arab",
+          "desc": "تصاميم وواجهات عربية من مجتمع Dribbble.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Arabic interfaces and visual design on Dribbble."
+        },
+        {
+          "name": "Godly",
+          "url": "https://godly.website/",
+          "desc": "أفضل تصميمات الويب الحديثة، منتقاة بعناية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A curated feed of the best modern web design."
+        },
+        {
+          "name": "Land-book",
+          "url": "https://land-book.com/",
+          "desc": "مكتبة صفحات هبوط مصنفة حسب النمط والقطاع.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A gallery of landing pages by style and industry."
+        },
+        {
+          "name": "Lapa Ninja",
+          "url": "https://www.lapa.ninja/",
+          "desc": "قوالب وصفحات هبوط ملهمة مع تفاصيل التنفيذ.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Landing page inspiration with implementation details."
+        },
+        {
+          "name": "Refero",
+          "url": "https://refero.design/",
+          "desc": "لقطات شاشة لمنتجات حقيقية، للبحث في أنماط الواجهات.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "Screenshots of real products for interface research."
+        },
+        {
+          "name": "Mobbin",
+          "url": "https://mobbin.com/",
+          "desc": "مكتبة واجهات تطبيقات ومواقع، مع خطة مجانية.",
+          "tags": [
+            "global",
+            "freemium"
+          ],
+          "desc_en": "A library of app and web UI patterns, with a free tier."
+        },
+        {
+          "name": "SiteInspire",
+          "url": "https://www.siteinspire.com/",
+          "desc": "مواقع مصنفة حسب الأسلوب والنوع.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Websites filtered by style and type."
+        },
+        {
+          "name": "Httpster",
+          "url": "https://httpster.net/",
+          "desc": "مواقع ويب مميزة بتصنيفات بسيطة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "A curated showcase of well-designed websites."
+        },
+        {
+          "name": "Navbar Gallery",
+          "url": "https://navbar.gallery/",
+          "desc": "معرض أنماط شريط التنقل من مواقع حقيقية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Real-world navigation bar patterns."
+        },
+        {
+          "name": "Design Spells",
+          "url": "https://designspells.com/",
+          "desc": "تفاصيل تصميمية صغيرة تصنع فرقًا في التجربة.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Small interaction details that make products feel right."
+        },
+        {
+          "name": "Codrops",
+          "url": "https://tympanus.net/codrops/",
+          "desc": "دروس وأفكار واجهات وتأثيرات بكسوم.",
+          "tags": [
+            "global",
+            "free",
+            "code"
+          ],
+          "desc_en": "Front-end tutorials, UI ideas and effects."
+        },
+        {
+          "name": "Frontend Mentor",
+          "url": "https://www.frontendmentor.io/",
+          "desc": "تحديات بناء واجهات من تصاميم حقيقية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Build real designs as front-end challenges."
+        },
+        {
+          "name": "SaaS Landing Page",
+          "url": "https://saaslandingpage.com/",
+          "desc": "أفضل أمثلة صفحات هبوط شركات SaaS.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "The best SaaS landing page examples."
+        }
+      ],
+      "desc_en": "Galleries and references for trends and interaction details."
+    },
+    {
+      "id": "optimize",
+      "ar": "تحسين الأصول",
+      "en": "Optimization",
+      "desc": "ضغط الصور وSVG وتقليل حجم الخطوط العربية.",
+      "items": [
+        {
+          "name": "Squoosh",
+          "url": "https://squoosh.app/",
+          "desc": "ضغط الصور وتحويل الصيغ محليًا في المتصفح.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Compress and convert images locally in the browser."
+        },
+        {
+          "name": "TinyPNG",
+          "url": "https://tinypng.com/",
+          "desc": "ضغط PNG وJPEG بجودة عالية وواجهة بسيطة.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "High-quality PNG and JPEG compression with a simple UI."
+        },
+        {
+          "name": "SVGOMG",
+          "url": "https://jakearchibald.github.io/svgomg/",
+          "desc": "تحسين ملفات SVG وتقليل حجمها مع معاينة مباشرة.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Optimise SVGs and compare the result live."
+        },
+        {
+          "name": "iLoveIMG",
+          "url": "https://www.iloveimg.com/",
+          "desc": "أدوات صور سريعة: ضغط، قص، تحويل، وتغيير حجم.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Quick image tools: compress, crop, convert and resize."
+        },
+        {
+          "name": "Compressor.io",
+          "url": "https://compressor.io/",
+          "desc": "ضغط JPEG وPNG وGIF وSVG مع مقارنة النتيجة.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Compress JPEG, PNG, GIF and SVG with before/after comparison."
+        },
+        {
+          "name": "Bulk Resize Photos",
+          "url": "https://bulkresizephotos.com/",
+          "desc": "تغيير حجم وضغط الصور دفعة واحدة داخل المتصفح.",
+          "tags": [
+            "global",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Bulk resize and compress images in the browser."
+        }
+      ],
+      "desc_en": "Compress images and SVG, and cut Arabic font weight."
+    },
+    {
+      "id": "arabic-dev",
+      "ar": "معالجة العربية للمطورين",
+      "en": "Arabic for Developers",
+      "desc": "مكتبات وأدوات للتعامل مع النص العربي برمجيًا.",
+      "items": [
+        {
+          "name": "CAMeL Tools",
+          "url": "https://camel-tools.readthedocs.io/",
+          "desc": "أدوات NLP عربية: تطبيع، تشكيل، لهجات، وتحليل صرفي.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Arabic NLP: normalisation, diacritisation, dialects and morphology."
+        },
+        {
+          "name": "PyArabic",
+          "url": "https://github.com/linuxscout/pyarabic",
+          "desc": "معالجة النصوص العربية: تشكيل، أرقام، حروف، وترميز.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Arabic text utilities: diacritics, numbers, letters and encoding."
+        },
+        {
+          "name": "Arabic Reshaper",
+          "url": "https://github.com/mpcabd/python-arabic-reshaper",
+          "desc": "تشكيل الحروف العربية للطباعة في بيئات لا تدعم الاتصال.",
+          "tags": [
+            "ar",
+            "free",
+            "code"
+          ],
+          "desc_en": "Shape Arabic letters for environments that do not join them."
+        },
+        {
+          "name": "CLDR",
+          "url": "https://cldr.unicode.org/",
+          "desc": "بيانات التوطين: الأرقام والتواريخ والجمع العربي.",
+          "tags": [
+            "ar",
+            "free"
+          ],
+          "desc_en": "Unicode locale data: Arabic numbers, dates and plural rules."
+        },
+        {
+          "name": "Mishkal",
+          "url": "https://tahadz.com/mishkal",
+          "desc": "تشكيل النصوص العربية آليًا قبل النشر أو التصميم.",
+          "tags": [
+            "ar",
+            "free",
+            "tool"
+          ],
+          "desc_en": "Automatic Arabic diacritisation before publishing or design."
+        }
+      ],
+      "desc_en": "Libraries for processing Arabic text in code."
+    },
+    {
+      "id": "standards",
+      "ar": "معايير ومراجع",
+      "en": "Standards & Specs",
+      "desc": "مواصفات W3C وUnicode التي تحكم تخطيط العربية واتجاه النص.",
+      "items": [
+        {
+          "name": "W3C — Arabic Layout Requirements",
+          "url": "https://www.w3.org/TR/alreq/",
+          "desc": "متطلبات تخطيط العربية والفارسية على الويب: الاتجاه، التشكيل، والفواصل.",
+          "tags": [
+            "ar",
+            "global",
+            "free"
+          ],
+          "desc_en": "Arabic and Persian layout requirements for the web: direction, shaping, breaks."
+        },
+        {
+          "name": "W3C — dir attribute",
+          "url": "https://www.w3.org/International/questions/qa-html-dir/",
+          "desc": "دليل عملي لاستخدام dir واتجاه النص في HTML.",
+          "tags": [
+            "ar",
+            "global",
+            "free"
+          ],
+          "desc_en": "A practical guide to dir and text direction in HTML."
+        },
+        {
+          "name": "MDN — Logical Properties",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values",
+          "desc": "الخصائص المنطقية في CSS التي تجعل التصميم يعمل في الاتجاهين.",
+          "tags": [
+            "ar",
+            "global",
+            "free"
+          ],
+          "desc_en": "CSS logical properties that make layouts work in both directions."
+        },
+        {
+          "name": "MDN — dir",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir",
+          "desc": "مرجع سريع لسمة dir وقيمها على مستوى العنصر.",
+          "tags": [
+            "ar",
+            "global",
+            "free"
+          ],
+          "desc_en": "A quick reference for the dir attribute and its values."
+        },
+        {
+          "name": "WCAG 2.2 Quick Reference",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+          "desc": "مرجع سريع لمعايير إمكانية الوصول عند تصميم واجهات عربية.",
+          "tags": [
+            "global",
+            "free"
+          ],
+          "desc_en": "Accessibility requirements for designing Arabic interfaces."
+        },
+        {
+          "name": "Unicode UAX #9",
+          "url": "https://www.unicode.org/reports/tr9/",
+          "desc": "المواصفة الكاملة لخوارزمية الاتجاه ثنائي Bidi.",
+          "tags": [
+            "ar",
+            "global",
+            "free"
+          ],
+          "desc_en": "The full specification of the Unicode bidirectional algorithm."
+        }
+      ],
+      "desc_en": "W3C and Unicode specifications for Arabic layout and direction."
+    }
+  ]
+}

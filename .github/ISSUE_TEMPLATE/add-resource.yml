@@ -1,0 +1,64 @@
+name: Suggest a resource
+description: اقترح موردًا جديدًا للقائمة
+title: "[مورد] "
+labels: ["new-resource"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: اسم المورد
+      placeholder: مثال — خط Cairo
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: الرابط المباشر
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: لماذا يستحق الإضافة؟
+      description: جملة أو جملتان عن الفائدة الحقيقية، لا نسخًا من وصف الموقع.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: القسم المناسب
+      options:
+        - الخطوط العربية
+        - أدوات الخط والطباعة
+        - الألوان والتباين
+        - الأيقونات
+        - الصور والفيديو والصوت
+        - الرسوم والتوضيحات
+        - واجهات ومكتبات RTL
+        - قوالب ومكونات جاهزة
+        - أدوات التصميم
+        - الموكبات والعروض
+        - الإلهام
+        - تحسين الأصول
+        - معالجة العربية للمطورين
+        - معايير ومراجع
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تأكيدات
+      options:
+        - label: المورد مجاني أو لديه خطة مجانية واضحة
+          required: true
+        - label: الرابط مباشر وليس رابط إحالة أو صفحة وسيطة
+          required: true
+        - label: راجعت أن المورد غير موجود مسبقًا في القائمة
+          required: true
+        - label: الوصف مكتوب بصيغتي العربية والإنجليزية
+          required: false

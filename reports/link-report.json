@@ -1,0 +1,1643 @@
+{
+  "checked_at": "2026-11-29T16:24:33+00:00",
+  "duration_seconds": 19.9,
+  "repo": "almahers/awesome-arabic-design",
+  "totals": {
+    "ok": 141,
+    "blocked": 22,
+    "broken": 0,
+    "total": 163
+  },
+  "items": [
+    {
+      "name": "Google Fonts — Arabic",
+      "url": "https://fonts.google.com/?script=Arab",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/?script=Arab",
+      "error": null
+    },
+    {
+      "name": "خطوط مجمع الملك فهد",
+      "url": "https://fonts.qurancomplex.gov.sa/fonts",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://qurancomplex.gov.sa/fonts",
+      "error": null
+    },
+    {
+      "name": "Amiri",
+      "url": "https://github.com/aliftype/amiri",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/aliftype/amiri",
+      "error": null
+    },
+    {
+      "name": "Noto Arabic",
+      "url": "https://github.com/notofonts/arabic",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/notofonts/arabic",
+      "error": null
+    },
+    {
+      "name": "IBM Plex Sans Arabic",
+      "url": "https://github.com/IBM/plex",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/IBM/plex",
+      "error": null
+    },
+    {
+      "name": "Cairo",
+      "url": "https://fonts.google.com/specimen/Cairo",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Cairo",
+      "error": null
+    },
+    {
+      "name": "Tajawal",
+      "url": "https://github.com/googlefonts/tajawal",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/googlefonts/tajawal",
+      "error": null
+    },
+    {
+      "name": "Almarai",
+      "url": "https://fonts.google.com/specimen/Almarai",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Almarai",
+      "error": null
+    },
+    {
+      "name": "Rubik",
+      "url": "https://fonts.google.com/specimen/Rubik",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Rubik",
+      "error": null
+    },
+    {
+      "name": "Readex Pro",
+      "url": "https://fonts.google.com/specimen/Readex+Pro",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Readex+Pro",
+      "error": null
+    },
+    {
+      "name": "Scheherazade New",
+      "url": "https://software.sil.org/scheherazade/",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://software.sil.org/scheherazade/",
+      "error": null
+    },
+    {
+      "name": "El Messiri",
+      "url": "https://github.com/Gue3bara/El-Messiri",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/Gue3bara/El-Messiri",
+      "error": null
+    },
+    {
+      "name": "Aref Ruqaa",
+      "url": "https://fonts.google.com/specimen/Aref+Ruqaa",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Aref+Ruqaa",
+      "error": null
+    },
+    {
+      "name": "Reem Kufi",
+      "url": "https://fonts.google.com/specimen/Reem+Kufi",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/specimen/Reem+Kufi",
+      "error": null
+    },
+    {
+      "name": "Vazirmatn",
+      "url": "https://github.com/rastikerdar/vazirmatn",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/rastikerdar/vazirmatn",
+      "error": null
+    },
+    {
+      "name": "Fontsource",
+      "url": "https://fontsource.org/",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontsource.org/",
+      "error": null
+    },
+    {
+      "name": "29LT",
+      "url": "https://29lt.com/",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.29lt.com/",
+      "error": null
+    },
+    {
+      "name": "TPTQ Arabic",
+      "url": "https://www.tptq-arabic.com/",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://tptq-arabic.com/",
+      "error": null
+    },
+    {
+      "name": "Khatt Foundation",
+      "url": "https://khtt.org/",
+      "category": "الخطوط العربية",
+      "category_id": "fonts",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.khtt.net/",
+      "error": null
+    },
+    {
+      "name": "Fontdrop",
+      "url": "https://fontdrop.info/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontdrop.info/",
+      "error": null
+    },
+    {
+      "name": "Wudooh",
+      "url": "https://wudooh.app/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://wudooh.app/",
+      "error": null
+    },
+    {
+      "name": "FontForge",
+      "url": "https://fontforge.org/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontforge.org/",
+      "error": null
+    },
+    {
+      "name": "FontTools",
+      "url": "https://github.com/fonttools/fonttools",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/fonttools/fonttools",
+      "error": null
+    },
+    {
+      "name": "glyphhanger",
+      "url": "https://github.com/filamentgroup/glyphhanger",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/filamentgroup/glyphhanger",
+      "error": null
+    },
+    {
+      "name": "subfont",
+      "url": "https://github.com/Munter/subfont",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/Munter/subfont",
+      "error": null
+    },
+    {
+      "name": "Font Flipper",
+      "url": "https://fontflipper.com/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontflipper.com/",
+      "error": null
+    },
+    {
+      "name": "Fontjoy",
+      "url": "https://fontjoy.com/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontjoy.com/",
+      "error": null
+    },
+    {
+      "name": "Fontpair",
+      "url": "https://fontpair.co/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontpair.co/",
+      "error": null
+    },
+    {
+      "name": "Typescale",
+      "url": "https://typescale.com/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://typescale.com/",
+      "error": null
+    },
+    {
+      "name": "Google Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/knowledge",
+      "error": null
+    },
+    {
+      "name": "Aripsum",
+      "url": "https://github.com/housamz/aripsum",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/housamz/aripsum",
+      "error": null
+    },
+    {
+      "name": "Arabic Keyboard",
+      "url": "https://arabic-keyboard.org/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "http://www.arabic-keyboard.org/",
+      "error": null
+    },
+    {
+      "name": "Yamli",
+      "url": "https://yamli.com/",
+      "category": "أدوات الخط والطباعة",
+      "category_id": "type-tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.yamli.com/",
+      "error": null
+    },
+    {
+      "name": "Coolors",
+      "url": "https://coolors.co/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://coolors.co/",
+      "error": null
+    },
+    {
+      "name": "Color Hunt",
+      "url": "https://colorhunt.co/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://colorhunt.co/",
+      "error": null
+    },
+    {
+      "name": "Happy Hues",
+      "url": "https://www.happyhues.co/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.happyhues.co/",
+      "error": null
+    },
+    {
+      "name": "Realtime Colors",
+      "url": "https://realtimecolors.com/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.realtimecolors.com/",
+      "error": null
+    },
+    {
+      "name": "Radix Colors",
+      "url": "https://www.radix-ui.com/colors",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.radix-ui.com/colors",
+      "error": null
+    },
+    {
+      "name": "Open Color",
+      "url": "https://yeun.github.io/open-color/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://yeun.github.io/open-color/",
+      "error": null
+    },
+    {
+      "name": "UI Colors",
+      "url": "https://uicolors.app/create",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://uicolors.app/generate",
+      "error": null
+    },
+    {
+      "name": "WebAIM Contrast Checker",
+      "url": "https://webaim.org/resources/contrastchecker/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://webaim.org/resources/contrastchecker/",
+      "error": null
+    },
+    {
+      "name": "Who Can Use",
+      "url": "https://www.whocanuse.com/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.whocanuse.com/",
+      "error": null
+    },
+    {
+      "name": "Color Review",
+      "url": "https://color.review/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://color.review/",
+      "error": null
+    },
+    {
+      "name": "WebGradients",
+      "url": "https://webgradients.com/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://webgradients.com/",
+      "error": null
+    },
+    {
+      "name": "Gradient Hunt",
+      "url": "https://gradienthunt.com/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://gradienthunt.com/",
+      "error": null
+    },
+    {
+      "name": "uiGradients",
+      "url": "https://uigradients.com/",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://uigradients.com/",
+      "error": null
+    },
+    {
+      "name": "Viz Palette",
+      "url": "https://projects.susielu.com/viz-palette",
+      "category": "الألوان والتباين",
+      "category_id": "colors",
+      "status": "ok",
+      "http": 200,
+      "final": "https://projects.susielu.com/viz-palette",
+      "error": null
+    },
+    {
+      "name": "Lucide",
+      "url": "https://lucide.dev/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://lucide.dev/",
+      "error": null
+    },
+    {
+      "name": "Phosphor Icons",
+      "url": "https://phosphoricons.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://phosphoricons.com/",
+      "error": null
+    },
+    {
+      "name": "Heroicons",
+      "url": "https://heroicons.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://heroicons.com/",
+      "error": null
+    },
+    {
+      "name": "Tabler Icons",
+      "url": "https://tabler.io/icons",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://tabler.io/icons",
+      "error": null
+    },
+    {
+      "name": "Remix Icon",
+      "url": "https://remixicon.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://remixicon.com/",
+      "error": null
+    },
+    {
+      "name": "Material Symbols",
+      "url": "https://fonts.google.com/icons",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fonts.google.com/icons",
+      "error": null
+    },
+    {
+      "name": "Iconify",
+      "url": "https://iconify.design/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://iconify.design/",
+      "error": null
+    },
+    {
+      "name": "Icônes",
+      "url": "https://icones.js.org/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://icones.js.org/",
+      "error": null
+    },
+    {
+      "name": "Iconoir",
+      "url": "https://iconoir.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://iconoir.com/",
+      "error": null
+    },
+    {
+      "name": "SVG Repo",
+      "url": "https://www.svgrepo.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.svgrepo.com/",
+      "error": null
+    },
+    {
+      "name": "Font Awesome",
+      "url": "https://fontawesome.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://fontawesome.com/",
+      "error": null
+    },
+    {
+      "name": "Noun Project",
+      "url": "https://thenounproject.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://thenounproject.com/",
+      "error": null
+    },
+    {
+      "name": "Salah Icons",
+      "url": "https://salahicons.com/",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.salahicons.com/",
+      "error": null
+    },
+    {
+      "name": "Islamicons",
+      "url": "https://islamicons.org/en",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://islamicons.org/en",
+      "error": null
+    },
+    {
+      "name": "Islamic Phrase Icons",
+      "url": "https://github.com/owaisalhashimi/Islamic-Phrase-Icons",
+      "category": "الأيقونات",
+      "category_id": "icons",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/owaisalhashimi/Islamic-Phrase-Icons",
+      "error": null
+    },
+    {
+      "name": "Unsplash",
+      "url": "https://unsplash.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 401,
+      "final": "https://unsplash.com/",
+      "error": null
+    },
+    {
+      "name": "Pexels",
+      "url": "https://www.pexels.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.pexels.com/",
+      "error": null
+    },
+    {
+      "name": "Pixabay",
+      "url": "https://pixabay.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://pixabay.com/",
+      "error": null
+    },
+    {
+      "name": "Openverse",
+      "url": "https://openverse.org/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://openverse.org/",
+      "error": null
+    },
+    {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://commons.wikimedia.org/wiki/Main_Page",
+      "error": null
+    },
+    {
+      "name": "The Met — Islamic Art",
+      "url": "https://www.metmuseum.org/art/collection/search?department=14",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 429,
+      "final": "https://www.metmuseum.org/art/collection/search?department=14",
+      "error": null
+    },
+    {
+      "name": "Pattern in Islamic Art",
+      "url": "https://patterninislamicart.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://patterninislamicart.com/",
+      "error": null
+    },
+    {
+      "name": "Smithsonian Open Access",
+      "url": "https://www.si.edu/openaccess",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.si.edu/openaccess",
+      "error": null
+    },
+    {
+      "name": "Library of Congress — Free to Use",
+      "url": "https://www.loc.gov/free-to-use/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.loc.gov/free-to-use/",
+      "error": null
+    },
+    {
+      "name": "Burst",
+      "url": "https://burst.shopify.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.shopify.com/stock-photos",
+      "error": null
+    },
+    {
+      "name": "Kaboompics",
+      "url": "https://kaboompics.com/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://kaboompics.com/",
+      "error": null
+    },
+    {
+      "name": "Coverr",
+      "url": "https://coverr.co/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://coverr.co/",
+      "error": null
+    },
+    {
+      "name": "Mixkit",
+      "url": "https://mixkit.co/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://mixkit.co/",
+      "error": null
+    },
+    {
+      "name": "Freesound",
+      "url": "https://freesound.org/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "ok",
+      "http": 200,
+      "final": "https://freesound.org/",
+      "error": null
+    },
+    {
+      "name": "Unsplash — Saudi Arabia",
+      "url": "https://unsplash.com/s/photos/saudi-arabia",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 401,
+      "final": "https://unsplash.com/s/photos/saudi-arabia",
+      "error": null
+    },
+    {
+      "name": "Pexels — Middle East",
+      "url": "https://www.pexels.com/search/middle%20east/",
+      "category": "الصور والفيديو والصوت",
+      "category_id": "media",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.pexels.com/search/middle%20east/",
+      "error": null
+    },
+    {
+      "name": "unDraw",
+      "url": "https://undraw.co/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://undraw.co/",
+      "error": null
+    },
+    {
+      "name": "Humaaans",
+      "url": "https://www.humaaans.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.humaaans.com/",
+      "error": null
+    },
+    {
+      "name": "Open Peeps",
+      "url": "https://www.openpeeps.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.openpeeps.com/",
+      "error": null
+    },
+    {
+      "name": "Open Doodles",
+      "url": "https://www.opendoodles.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.opendoodles.com/",
+      "error": null
+    },
+    {
+      "name": "DrawKit",
+      "url": "https://www.drawkit.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.drawkit.com/",
+      "error": null
+    },
+    {
+      "name": "Blush",
+      "url": "https://blush.design/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "blocked",
+      "http": 429,
+      "final": "https://blush.design/",
+      "error": null
+    },
+    {
+      "name": "Storyset",
+      "url": "https://storyset.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://storyset.com/",
+      "error": null
+    },
+    {
+      "name": "IRA Design",
+      "url": "https://iradesign.io/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://iradesign.io/",
+      "error": null
+    },
+    {
+      "name": "Popsy",
+      "url": "https://popsy.co/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://popsy.co/",
+      "error": null
+    },
+    {
+      "name": "3D Icons",
+      "url": "https://3dicons.co/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://3dicons.co/",
+      "error": null
+    },
+    {
+      "name": "Shapefest",
+      "url": "https://shapefest.com/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://shapefest.com/",
+      "error": null
+    },
+    {
+      "name": "Spline",
+      "url": "https://spline.design/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://spline.design/",
+      "error": null
+    },
+    {
+      "name": "Illlustrations",
+      "url": "https://illlustrations.co/",
+      "category": "الرسوم والتوضيحات",
+      "category_id": "illustrations",
+      "status": "ok",
+      "http": 200,
+      "final": "https://illlustrations.co/",
+      "error": null
+    },
+    {
+      "name": "Bootstrap — RTL",
+      "url": "https://getbootstrap.com/docs/5.3/getting-started/rtl/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://getbootstrap.com/docs/5.3/getting-started/rtl/",
+      "error": null
+    },
+    {
+      "name": "MUI — RTL",
+      "url": "https://mui.com/material-ui/customization/right-to-left/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://mui.com/material-ui/customization/right-to-left/",
+      "error": null
+    },
+    {
+      "name": "Ant Design — Direction",
+      "url": "https://ant.design/docs/react/i18n",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://ant.design/docs/react/i18n/",
+      "error": null
+    },
+    {
+      "name": "Mantine — RTL",
+      "url": "https://mantine.dev/styles/rtl/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://mantine.dev/styles/rtl/",
+      "error": null
+    },
+    {
+      "name": "Chakra UI v2 — RTL",
+      "url": "https://v2.chakra-ui.com/docs/styled-system/rtl-support",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://v2.chakra-ui.com/docs/styled-system/rtl-support",
+      "error": null
+    },
+    {
+      "name": "Vuetify — RTL",
+      "url": "https://vuetifyjs.com/en/features/rtl/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://vuetifyjs.com/en/features/rtl/",
+      "error": null
+    },
+    {
+      "name": "shadcn/ui — RTL",
+      "url": "https://ui.shadcn.com/docs/rtl",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://ui.shadcn.com/docs/rtl",
+      "error": null
+    },
+    {
+      "name": "RTL Styling 101",
+      "url": "https://rtlstyling.com/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://rtlstyling.com/",
+      "error": null
+    },
+    {
+      "name": "RTLCSS",
+      "url": "https://rtlcss.com/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://rtlcss.com/",
+      "error": null
+    },
+    {
+      "name": "Tailwind — RTL",
+      "url": "https://tailwindcss.com/docs/hover-focus-and-other-states#rtl-support",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://tailwindcss.com/docs/hover-focus-and-other-states#rtl-support",
+      "error": null
+    },
+    {
+      "name": "Karoon RTL Kit",
+      "url": "https://www.figma.com/community/file/1698394041960849933",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 202,
+      "final": "https://www.figma.com/community/file/1698394041960849933/karoon-rtl-ui-kit-for-persian-arabic-and-english",
+      "error": null
+    },
+    {
+      "name": "Wajha",
+      "url": "https://www.figma.com/community/file/1690813016952651844",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 202,
+      "final": "https://www.figma.com/community/file/1690813016952651844/wajha-arabic-corporate-website-template",
+      "error": null
+    },
+    {
+      "name": "Flip UI",
+      "url": "https://www.figma.com/community/file/1547247832612935088",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.figma.com/community/file/1547247832612935088/flip-ui-free-ui-kit-and-design-system",
+      "error": null
+    },
+    {
+      "name": "Untitled UI",
+      "url": "https://www.untitledui.com/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.untitledui.com/",
+      "error": null
+    },
+    {
+      "name": "shadcn/ui",
+      "url": "https://ui.shadcn.com/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://ui.shadcn.com/",
+      "error": null
+    },
+    {
+      "name": "DaisyUI",
+      "url": "https://daisyui.com/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://daisyui.com/",
+      "error": null
+    },
+    {
+      "name": "Preline UI",
+      "url": "https://preline.co/",
+      "category": "واجهات ومكتبات RTL",
+      "category_id": "ui",
+      "status": "ok",
+      "http": 200,
+      "final": "https://preline.co/",
+      "error": null
+    },
+    {
+      "name": "HTML5 UP",
+      "url": "https://html5up.net/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://html5up.net/",
+      "error": null
+    },
+    {
+      "name": "Start Bootstrap",
+      "url": "https://startbootstrap.com/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://startbootstrap.com/",
+      "error": null
+    },
+    {
+      "name": "Cruip",
+      "url": "https://cruip.com/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://cruip.com/",
+      "error": null
+    },
+    {
+      "name": "TemplateMo",
+      "url": "https://templatemo.com/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://templatemo.com/",
+      "error": null
+    },
+    {
+      "name": "Free Frontend",
+      "url": "https://freefrontend.com/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://freefrontend.com/",
+      "error": null
+    },
+    {
+      "name": "21st.dev",
+      "url": "https://21st.dev/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://21st.dev/",
+      "error": null
+    },
+    {
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://ui.aceternity.com/",
+      "error": null
+    },
+    {
+      "name": "Magic UI",
+      "url": "https://magicui.design/",
+      "category": "قوالب ومكونات جاهزة",
+      "category_id": "templates",
+      "status": "ok",
+      "http": 200,
+      "final": "https://magicui.design/",
+      "error": null
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.figma.com/",
+      "error": null
+    },
+    {
+      "name": "Penpot",
+      "url": "https://penpot.app/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://penpot.app/",
+      "error": null
+    },
+    {
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://excalidraw.com/",
+      "error": null
+    },
+    {
+      "name": "Canva",
+      "url": "https://www.canva.com/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.canva.com/",
+      "error": null
+    },
+    {
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.photopea.com/",
+      "error": null
+    },
+    {
+      "name": "Haikei",
+      "url": "https://haikei.app/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://haikei.app/",
+      "error": null
+    },
+    {
+      "name": "Get Waves",
+      "url": "https://getwaves.io/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://getwaves.io/",
+      "error": null
+    },
+    {
+      "name": "CSS Gradient",
+      "url": "https://cssgradient.io/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://cssgradient.io/",
+      "error": null
+    },
+    {
+      "name": "Neumorphism",
+      "url": "https://neumorphism.io/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://neumorphism.io/",
+      "error": null
+    },
+    {
+      "name": "Shadows Brumm",
+      "url": "https://shadows.brumm.af/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://shadows.brumm.af/",
+      "error": null
+    },
+    {
+      "name": "CSS Grid Generator",
+      "url": "https://cssgrid-generator.netlify.app/",
+      "category": "أدوات التصميم",
+      "category_id": "tools",
+      "status": "ok",
+      "http": 200,
+      "final": "https://cssgrid-generator.netlify.app/",
+      "error": null
+    },
+    {
+      "name": "Mockup World",
+      "url": "https://www.mockupworld.co/",
+      "category": "الموكبات والعروض",
+      "category_id": "mockups",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.mockupworld.co/",
+      "error": null
+    },
+    {
+      "name": "Mockups Design",
+      "url": "https://mockups-design.com/",
+      "category": "الموكبات والعروض",
+      "category_id": "mockups",
+      "status": "ok",
+      "http": 200,
+      "final": "https://mockups-design.com/",
+      "error": null
+    },
+    {
+      "name": "Pixeden",
+      "url": "https://www.pixeden.com/",
+      "category": "الموكبات والعروض",
+      "category_id": "mockups",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.pixeden.com/",
+      "error": null
+    },
+    {
+      "name": "Figma Community",
+      "url": "https://www.figma.com/community",
+      "category": "الموكبات والعروض",
+      "category_id": "mockups",
+      "status": "ok",
+      "http": 202,
+      "final": "https://www.figma.com/community",
+      "error": null
+    },
+    {
+      "name": "Awwwards",
+      "url": "https://www.awwwards.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.awwwards.com/",
+      "error": null
+    },
+    {
+      "name": "Behance — Arabic Typography",
+      "url": "https://www.behance.net/search/projects?search=arabic%20typography",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.behance.net/search/projects?search=arabic%20typography",
+      "error": null
+    },
+    {
+      "name": "Dribbble — Arab",
+      "url": "https://dribbble.com/tags/arab",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 202,
+      "final": "https://dribbble.com/tags/arab",
+      "error": null
+    },
+    {
+      "name": "Godly",
+      "url": "https://godly.website/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://recent.design/?ref=godly",
+      "error": null
+    },
+    {
+      "name": "Land-book",
+      "url": "https://land-book.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://land-book.com/",
+      "error": null
+    },
+    {
+      "name": "Lapa Ninja",
+      "url": "https://www.lapa.ninja/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.lapa.ninja/",
+      "error": null
+    },
+    {
+      "name": "Refero",
+      "url": "https://refero.design/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://refero.design/",
+      "error": null
+    },
+    {
+      "name": "Mobbin",
+      "url": "https://mobbin.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://mobbin.com/",
+      "error": null
+    },
+    {
+      "name": "SiteInspire",
+      "url": "https://www.siteinspire.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 429,
+      "final": "https://www.siteinspire.com/",
+      "error": null
+    },
+    {
+      "name": "Httpster",
+      "url": "https://httpster.net/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://httpster.net/",
+      "error": null
+    },
+    {
+      "name": "Navbar Gallery",
+      "url": "https://navbar.gallery/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://navbar.gallery/",
+      "error": null
+    },
+    {
+      "name": "Design Spells",
+      "url": "https://designspells.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 429,
+      "final": "https://designspells.com/",
+      "error": null
+    },
+    {
+      "name": "Codrops",
+      "url": "https://tympanus.net/codrops/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://tympanus.net/codrops/",
+      "error": null
+    },
+    {
+      "name": "Frontend Mentor",
+      "url": "https://www.frontendmentor.io/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.frontendmentor.io/",
+      "error": null
+    },
+    {
+      "name": "SaaS Landing Page",
+      "url": "https://saaslandingpage.com/",
+      "category": "الإلهام",
+      "category_id": "inspiration",
+      "status": "ok",
+      "http": 200,
+      "final": "https://saaslandingpage.com/",
+      "error": null
+    },
+    {
+      "name": "Squoosh",
+      "url": "https://squoosh.app/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "ok",
+      "http": 200,
+      "final": "https://squoosh.app/",
+      "error": null
+    },
+    {
+      "name": "TinyPNG",
+      "url": "https://tinypng.com/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "ok",
+      "http": 200,
+      "final": "https://tinypng.com/",
+      "error": null
+    },
+    {
+      "name": "SVGOMG",
+      "url": "https://jakearchibald.github.io/svgomg/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "ok",
+      "http": 200,
+      "final": "https://jakearchibald.github.io/svgomg/",
+      "error": null
+    },
+    {
+      "name": "iLoveIMG",
+      "url": "https://www.iloveimg.com/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.iloveimg.com/",
+      "error": null
+    },
+    {
+      "name": "Compressor.io",
+      "url": "https://compressor.io/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://compressor.io/",
+      "error": null
+    },
+    {
+      "name": "Bulk Resize Photos",
+      "url": "https://bulkresizephotos.com/",
+      "category": "تحسين الأصول",
+      "category_id": "optimize",
+      "status": "ok",
+      "http": 200,
+      "final": "https://bulkresizephotos.com/",
+      "error": null
+    },
+    {
+      "name": "CAMeL Tools",
+      "url": "https://camel-tools.readthedocs.io/",
+      "category": "معالجة العربية للمطورين",
+      "category_id": "arabic-dev",
+      "status": "ok",
+      "http": 200,
+      "final": "https://camel-tools.readthedocs.io/en/latest/",
+      "error": null
+    },
+    {
+      "name": "PyArabic",
+      "url": "https://github.com/linuxscout/pyarabic",
+      "category": "معالجة العربية للمطورين",
+      "category_id": "arabic-dev",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/linuxscout/pyarabic",
+      "error": null
+    },
+    {
+      "name": "Arabic Reshaper",
+      "url": "https://github.com/mpcabd/python-arabic-reshaper",
+      "category": "معالجة العربية للمطورين",
+      "category_id": "arabic-dev",
+      "status": "ok",
+      "http": 200,
+      "final": "https://github.com/mpcabd/python-arabic-reshaper",
+      "error": null
+    },
+    {
+      "name": "CLDR",
+      "url": "https://cldr.unicode.org/",
+      "category": "معالجة العربية للمطورين",
+      "category_id": "arabic-dev",
+      "status": "ok",
+      "http": 200,
+      "final": "https://cldr.unicode.org/",
+      "error": null
+    },
+    {
+      "name": "Mishkal",
+      "url": "https://tahadz.com/mishkal",
+      "category": "معالجة العربية للمطورين",
+      "category_id": "arabic-dev",
+      "status": "ok",
+      "http": 200,
+      "final": "https://tahadz.com/mishkal",
+      "error": null
+    },
+    {
+      "name": "W3C — Arabic Layout Requirements",
+      "url": "https://www.w3.org/TR/alreq/",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.w3.org/TR/alreq/",
+      "error": null
+    },
+    {
+      "name": "W3C — dir attribute",
+      "url": "https://www.w3.org/International/questions/qa-html-dir/",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.w3.org/International/questions/qa-html-dir/",
+      "error": null
+    },
+    {
+      "name": "MDN — Logical Properties",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "ok",
+      "http": 200,
+      "final": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values",
+      "error": null
+    },
+    {
+      "name": "MDN — dir",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "ok",
+      "http": 200,
+      "final": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir",
+      "error": null
+    },
+    {
+      "name": "WCAG 2.2 Quick Reference",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "blocked",
+      "http": 403,
+      "final": "https://www.w3.org/WAI/WCAG22/quickref/",
+      "error": null
+    },
+    {
+      "name": "Unicode UAX #9",
+      "url": "https://www.unicode.org/reports/tr9/",
+      "category": "معايير ومراجع",
+      "category_id": "standards",
+      "status": "ok",
+      "http": 200,
+      "final": "https://www.unicode.org/reports/tr9/",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+name: Broken link
+description: أبلغ عن رابط لا يعمل
+title: "[رابط مكسور] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: الرابط
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: input
+    id: section
+    attributes:
+      label: القسم في القائمة
+      placeholder: الخطوط العربية
+    validations:
+      required: false
+
+  - type: textarea
+    id: details
+    attributes:
+      label: ماذا حدث؟
+      description: خطأ 404، تحويل لموقع آخر، أو صفحة مختلفة عن الوصف.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: تأكيد
+      options:
+        - label: جرّبت الرابط في متصفح آخر أو شبكة أخرى
+          required: false

@@ -1,0 +1,28 @@
+name: Build check
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - "scripts/build_readme.py"
+      - "README.md"
+      - "README.en.md"
+      - "docs/resources.json"
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  generated-files:
+    name: README and site data are in sync
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify generated files
+        run: python scripts/build_readme.py --check
