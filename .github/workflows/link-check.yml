@@ -18,6 +18,8 @@ permissions:
 jobs:
   check:
     name: Check every resource link
+    # The job commits a refreshed report; that bot push must not re-trigger it.
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
