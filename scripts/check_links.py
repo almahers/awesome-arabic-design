@@ -2,9 +2,10 @@
 """Check every resource URL in data/resources.json.
 
 Status buckets:
-  ok      -> HTTP < 400
-  blocked -> 401/403/429/999 (bot protection; the link can still work in a browser)
-  broken  -> 404/410/5xx/timeouts/network errors
+  ok          -> HTTP < 400
+  blocked     -> 401/403/429/999 (bot protection; the link can still work in a browser)
+  unreachable -> timeouts / DNS / connection errors after retries (network noise, not proof of a dead page)
+  broken      -> 404/410/5xx
 
 Usage:
   python scripts/check_links.py                 # report only
@@ -32,7 +33,7 @@ UA = (
     "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 )
 BLOCKED_CODES = {401, 403, 429, 999}
-TIMEOUT = 20
+TIMEOUT = 30
 WORKERS = 16
 
 
@@ -75,16 +76,17 @@ def fetch(url: str) -> tuple[int | None, str, str | None]:
 
 
 def check(item: dict) -> dict:
-    attempts = 2
     code = None
     final = item["url"]
     error = None
-    for attempt in range(attempts):
+    for attempt in range(3):
         code, final, error = fetch(item["url"])
         if code is not None:
             break
-        time.sleep(1.5 * (attempt + 1))
-    if code is not None and code < 400:
+        time.sleep(2 * (attempt + 1))
+    if code is None:
+        status = "unreachable"
+    elif code < 400:
         status = "ok"
     elif code in BLOCKED_CODES:
         status = "blocked"
@@ -124,6 +126,7 @@ def main() -> int:
     totals = {
         "ok": sum(1 for r in results if r["status"] == "ok"),
         "blocked": sum(1 for r in results if r["status"] == "blocked"),
+        "unreachable": sum(1 for r in results if r["status"] == "unreachable"),
         "broken": sum(1 for r in results if r["status"] == "broken"),
         "total": len(results),
     }
@@ -145,7 +148,8 @@ def main() -> int:
         "",
         f"- التاريخ: **{report['checked_at']}**",
         f"- الإجمالي: **{totals['total']}** · سليم: **{totals['ok']}** · "
-        f"محجوب آليًا: **{totals['blocked']}** · مكسور: **{totals['broken']}**",
+        f"محجوب آليًا: **{totals['blocked']}** · تعذّر الوصول: **{totals['unreachable']}** · "
+        f"مكسور: **{totals['broken']}**",
         "",
     ]
     broken = [r for r in results if r["status"] == "broken"]
@@ -168,15 +172,29 @@ def main() -> int:
             f"| {r['category']} | {r['name']} | <{r['url']}> | {r['http']} |" for r in blocked
         ]
         lines.append("")
+    unreachable = [r for r in results if r["status"] == "unreachable"]
+    if unreachable:
+        lines += [
+            "## تعذّر الوصول بعد إعادة المحاولة (شبكة/مهلة)",
+            "",
+            "| القسم | المورد | الرابط | الخطأ |",
+            "|---|---|---|---|",
+        ]
+        lines += [
+            f"| {r['category']} | {r['name']} | <{r['url']}> | {r['error']} |" for r in unreachable
+        ]
+        lines.append("")
     (REPORTS / "link-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print(
         f"\nTotal {totals['total']} | ok {totals['ok']} | "
-        f"blocked {totals['blocked']} | broken {totals['broken']} "
-        f"({report['duration_seconds']}s)"
+        f"blocked {totals['blocked']} | unreachable {totals['unreachable']} | "
+        f"broken {totals['broken']} ({report['duration_seconds']}s)"
     )
     for r in broken:
         print(f"  BROKEN {r['http']} {r['name']} -> {r['url']} {r['error'] or ''}")
+    for r in unreachable:
+        print(f"  UNREACHABLE {r['name']} -> {r['url']} {r['error'] or ''}")
     return 2 if (broken and args.fail_on_broken) else 0
 
 
