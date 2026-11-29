@@ -20,7 +20,7 @@
 <a href=".github/workflows/link-check.yml"><img src="https://img.shields.io/badge/checked-weekly-0E6B5C?style=flat-square" alt="checked weekly"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2563EB?style=flat-square" alt="MIT license"></a></p>
 
-**163 موردًا** في **14 قسمًا**. آخر فحص آلي: **29 نوفمبر 2026** — **0 مكسور** · **18 محجوبًا** · **1 تعذّر الوصول** · [تقرير الفحص](reports/link-report.md). لا تُدرج القائمة رابطًا لم يُفحص.
+**163 موردًا** في **14 قسمًا**. آخر فحص آلي: **29 نوفمبر 2026** — **0 مكسور** · **18 محجوبًا** · **2 تعذّر الوصول** · [تقرير الفحص](reports/link-report.md). لا تُدرج القائمة رابطًا لم يُفحص.
 
 <p align="center"><a href="https://almahers.github.io/awesome-arabic-design/"><img src="assets/site-preview.png" alt="لقطة من موقع موارد التصميم العربية" width="920"></a></p>
 

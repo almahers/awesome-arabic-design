@@ -10,12 +10,12 @@
     "count_sections": 14,
     "count_items": 163,
     "check": {
-      "checked_at": "2026-11-29T17:09:04+00:00",
+      "checked_at": "2026-11-29T17:13:35+00:00",
       "checked_at_ar": "29 نوفمبر 2026",
       "totals": {
-        "ok": 144,
+        "ok": 143,
         "blocked": 18,
-        "unreachable": 1,
+        "unreachable": 2,
         "broken": 0,
         "total": 163
       },
