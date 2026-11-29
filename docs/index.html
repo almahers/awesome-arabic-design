@@ -495,6 +495,7 @@
       links: "رابطًا",
       broken: "مكسور",
       blocked: "محجوب آليًا",
+      unreachable: "تعذّر الوصول",
       theme: "تبديل الوضع",
       langLabel: "English",
       langTitle: "Switch to English",
@@ -539,6 +540,7 @@
       links: "links",
       broken: "broken",
       blocked: "bot-blocked",
+      unreachable: "unreachable",
       theme: "Toggle theme",
       langLabel: "العربية",
       langTitle: "التبديل إلى العربية",
@@ -667,8 +669,8 @@
     brokenEl.classList.toggle("ok", broken === 0);
     $("#last-check").textContent = t("lastCheck") + ": " + fmtDate(check.checked_at);
     $("#check-totals").textContent = check.totals
-      ? `${check.totals.total} ${t("links")} · ${check.totals.broken} ${t("broken")}` +
-        (check.totals.blocked ? ` · ${check.totals.blocked} ${t("blocked")}` : "")
+      ? `${check.totals.total} ${t("links")} · ${check.totals.broken} ${t("broken")} · ${check.totals.blocked} ${t("blocked")}` +
+        (check.totals.unreachable ? ` · ${check.totals.unreachable} ${t("unreachable")}` : "")
       : "—";
     const lead = document.querySelector('[data-i18n="lead"]');
     if (lead) lead.textContent = fill(t("lead"), { n: meta.count_items, s: meta.count_sections });

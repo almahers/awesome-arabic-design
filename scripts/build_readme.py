@@ -210,6 +210,7 @@ def readme_ar(data: dict, report: dict | None) -> str:
     checked = fmt_date_ar(report["checked_at"]) if report else "—"
     broken = report["totals"]["broken"] if report else "—"
     blocked = report["totals"]["blocked"] if report else "—"
+    unreachable = report["totals"].get("unreachable", 0) if report else "—"
     return f"""<div dir="rtl">
 
 <a id="top"></a>
@@ -229,7 +230,7 @@ def readme_ar(data: dict, report: dict | None) -> str:
 
 <p align="center">{badges(data, "ar")}</p>
 
-**{n} موردًا** في **{s} قسمًا**. آخر فحص آلي: **{checked}** — **{broken} رابط مكسور**، و**{blocked} رابطًا محجوبًا عن الفحص الآلي** (مفصّلة في تقرير الفحص). لا تُدرج القائمة رابطًا لم يُفحص.
+**{n} موردًا** في **{s} قسمًا**. آخر فحص آلي: **{checked}** — **{broken} مكسور** · **{blocked} محجوبًا** · **{unreachable} تعذّر الوصول** · [تقرير الفحص](reports/link-report.md). لا تُدرج القائمة رابطًا لم يُفحص.
 
 <p align="center"><a href="{SITE}"><img src="assets/site-preview.png" alt="لقطة من موقع موارد التصميم العربية" width="920"></a></p>
 
@@ -286,6 +287,7 @@ def readme_en(data: dict, report: dict | None) -> str:
     checked = fmt_date_en(report["checked_at"]) if report else "—"
     broken = report["totals"]["broken"] if report else "—"
     blocked = report["totals"]["blocked"] if report else "—"
+    unreachable = report["totals"].get("unreachable", 0) if report else "—"
     return f"""<a id="top"></a>
 
 <p align="center"><img src="assets/logo.svg" width="76" height="76" alt=""></p>
@@ -303,7 +305,7 @@ def readme_en(data: dict, report: dict | None) -> str:
 
 <p align="center">{badges(data, "en")}</p>
 
-**{n} resources** across **{s} sections**. Last automated check: **{checked}** — **{broken} broken links**, **{blocked} bot-blocked** (listed in the report).
+**{n} resources** across **{s} sections**. Last automated check: **{checked}** — **{broken} broken** · **{blocked} blocked** · **{unreachable} unreachable** · [link report](reports/link-report.md).
 
 <p align="center"><a href="{SITE}"><img src="assets/site-preview.png" alt="A screenshot of the Awesome Arabic Design website" width="920"></a></p>
 
