@@ -1,13 +1,12 @@
 # تقرير فحص الروابط — Link check report
 
-- التاريخ: **2026-11-29T17:13:35+00:00**
-- الإجمالي: **163** · سليم: **143** · محجوب آليًا: **18** · تعذّر الوصول: **2** · مكسور: **0**
+- التاريخ: **2026-11-29T17:16:13+00:00**
+- الإجمالي: **163** · سليم: **144** · محجوب آليًا: **18** · تعذّر الوصول: **1** · مكسور: **0**
 
 ## محجوب عن الفحص الآلي (يعمل عادة في المتصفح)
 
 | القسم | المورد | الرابط | HTTP |
 |---|---|---|---|
-| الألوان والتباين | Coolors | <https://coolors.co/> | 403 |
 | الصور والفيديو والصوت | Unsplash | <https://unsplash.com/> | 401 |
 | الصور والفيديو والصوت | Pexels | <https://www.pexels.com/> | 403 |
 | الصور والفيديو والصوت | Pixabay | <https://pixabay.com/> | 403 |
@@ -18,6 +17,7 @@
 | الصور والفيديو والصوت | Pexels — Middle East | <https://www.pexels.com/search/middle%20east/> | 403 |
 | الرسوم والتوضيحات | Blush | <https://blush.design/> | 429 |
 | أدوات التصميم | Canva | <https://www.canva.com/> | 403 |
+| الإلهام | Awwwards | <https://www.awwwards.com/> | 403 |
 | الإلهام | Behance — Arabic Typography | <https://www.behance.net/search/projects?search=arabic%20typography> | 403 |
 | الإلهام | Lapa Ninja | <https://www.lapa.ninja/> | 403 |
 | الإلهام | SiteInspire | <https://www.siteinspire.com/> | 429 |
@@ -31,5 +31,4 @@
 | القسم | المورد | الرابط | الخطأ |
 |---|---|---|---|
 | أدوات التصميم | Shadows Brumm | <https://shadows.brumm.af/> | URLError: <urlopen error timed out> |
-| الإلهام | Awwwards | <https://www.awwwards.com/> | URLError: <urlopen error [Errno 101] Network is unreachable> |
 

@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-29T17:13:35+00:00",
-  "duration_seconds": 105.3,
+  "checked_at": "2026-11-29T17:16:13+00:00",
+  "duration_seconds": 104.5,
   "repo": "almahers/awesome-arabic-design",
   "totals": {
-    "ok": 143,
+    "ok": 144,
     "blocked": 18,
-    "unreachable": 2,
+    "unreachable": 1,
     "broken": 0,
     "total": 163
   },
@@ -345,8 +345,8 @@
       "url": "https://coolors.co/",
       "category": "الألوان والتباين",
       "category_id": "colors",
-      "status": "blocked",
-      "http": 403,
+      "status": "ok",
+      "http": 200,
       "final": "https://coolors.co/",
       "error": null
     },
@@ -1316,7 +1316,7 @@
       "category": "الموكبات والعروض",
       "category_id": "mockups",
       "status": "ok",
-      "http": 202,
+      "http": 200,
       "final": "https://www.figma.com/community",
       "error": null
     },
@@ -1325,10 +1325,10 @@
       "url": "https://www.awwwards.com/",
       "category": "الإلهام",
       "category_id": "inspiration",
-      "status": "unreachable",
-      "http": null,
+      "status": "blocked",
+      "http": 403,
       "final": "https://www.awwwards.com/",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "error": null
     },
     {
       "name": "Behance — Arabic Typography",

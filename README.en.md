@@ -18,7 +18,7 @@
 <a href=".github/workflows/link-check.yml"><img src="https://img.shields.io/badge/checked-weekly-0E6B5C?style=flat-square" alt="checked weekly"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2563EB?style=flat-square" alt="MIT license"></a></p>
 
-**163 resources** across **14 sections**. Last automated check: **29 November 2026** — **0 broken** · **18 blocked** · **2 unreachable** · [link report](reports/link-report.md).
+**163 resources** across **14 sections**. Last automated check: **29 November 2026** — **0 broken** · **18 blocked** · **1 unreachable** · [link report](reports/link-report.md).
 
 <p align="center"><a href="https://almahers.github.io/awesome-arabic-design/"><img src="assets/site-preview.png" alt="A screenshot of the Awesome Arabic Design website" width="920"></a></p>
 
