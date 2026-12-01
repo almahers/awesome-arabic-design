@@ -1357,6 +1357,17 @@
           "desc_en": "An open-source Figma alternative that runs in the browser."
         },
         {
+          "name": "Kite",
+          "url": "https://kite.new/",
+          "desc": "محرر تصميم يتشاركه فريقك ووكلاء الذكاء الاصطناعي عبر MCP مستضاف، بطبقات قابلة للتحرير وخطة مجانية.",
+          "desc_en": "Design editor your team and AI agents share via hosted MCP, with real editable layers and a free plan.",
+          "tags": [
+            "global",
+            "freemium",
+            "tool"
+          ]
+        },
+        {
           "name": "Excalidraw",
           "url": "https://excalidraw.com/",
           "desc": "رسم مخططات وWireframes بأسلوب يدوي سريع.",
