@@ -104,7 +104,7 @@
 6. [Illustrations & 3D](#illustrations) · 13
 7. [RTL UI & Libraries](#ui) · 17
 8. [Templates & Components](#templates) · 8
-9. [Design Tools](#tools) · 11
+9. [Design Tools](#tools) · 12
 10. [Mockups](#mockups) · 4
 11. [Inspiration](#inspiration) · 15
 12. [Optimization](#optimize) · 6
@@ -317,7 +317,7 @@ Editable website templates and UI components.
 
 <a id="tools"></a>
 
-## Design Tools · 11
+## Design Tools · 12
 
 Editors and visual generators that run in the browser.
 
@@ -325,6 +325,7 @@ Editors and visual generators that run in the browser.
 |---|---|---|
 | [Figma](https://www.figma.com/) | The collaborative design standard, with a huge community file library. | `Global` `Freemium` `Tool` |
 | [Penpot](https://penpot.app/) | An open-source Figma alternative that runs in the browser. | `Global` `Free` `Code` `Tool` |
+| [Kite](https://kite.new/) | Design editor your team and AI agents share via hosted MCP, with real editable layers and a free plan. | `Global` `Freemium` `Tool` |
 | [Excalidraw](https://excalidraw.com/) | Fast hand-drawn diagrams and wireframes. | `Global` `Free` `Tool` |
 | [Canva](https://www.canva.com/) | Quick design for social and print, with a free tier. | `Global` `Freemium` `Tool` |
 | [Photopea](https://www.photopea.com/) | A browser Photoshop alternative that opens PSD and AI files. | `Global` `Free` `Tool` |
