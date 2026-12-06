@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-29T17:16:13+00:00",
-  "duration_seconds": 104.5,
+  "checked_at": "2026-12-06T11:42:47+00:00",
+  "duration_seconds": 105.8,
   "repo": "almahers/awesome-arabic-design",
   "totals": {
-    "ok": 144,
-    "blocked": 18,
-    "unreachable": 1,
+    "ok": 142,
+    "blocked": 19,
+    "unreachable": 2,
     "broken": 0,
     "total": 163
   },
@@ -205,10 +205,10 @@
       "url": "https://fontdrop.info/",
       "category": "أدوات الخط والطباعة",
       "category_id": "type-tools",
-      "status": "ok",
-      "http": 200,
+      "status": "unreachable",
+      "http": null,
       "final": "https://fontdrop.info/",
-      "error": null
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "Wudooh",
@@ -345,8 +345,8 @@
       "url": "https://coolors.co/",
       "category": "الألوان والتباين",
       "category_id": "colors",
-      "status": "ok",
-      "http": 200,
+      "status": "blocked",
+      "http": 403,
       "final": "https://coolors.co/",
       "error": null
     },
