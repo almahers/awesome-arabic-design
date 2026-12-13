@@ -10,13 +10,13 @@
     "count_sections": 14,
     "count_items": 163,
     "check": {
-      "checked_at": "2026-12-06T11:42:47+00:00",
-      "checked_at_ar": "6 ديسمبر 2026",
+      "checked_at": "2026-12-13T17:24:22+00:00",
+      "checked_at_ar": "13 ديسمبر 2026",
       "totals": {
         "ok": 142,
         "blocked": 19,
-        "unreachable": 2,
-        "broken": 0,
+        "unreachable": 1,
+        "broken": 1,
         "total": 163
       },
       "report": "reports/link-report.json"

@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-06T11:42:47+00:00",
-  "duration_seconds": 105.8,
+  "checked_at": "2026-12-13T17:24:22+00:00",
+  "duration_seconds": 107.2,
   "repo": "almahers/awesome-arabic-design",
   "totals": {
     "ok": 142,
     "blocked": 19,
-    "unreachable": 2,
-    "broken": 0,
+    "unreachable": 1,
+    "broken": 1,
     "total": 163
   },
   "items": [
@@ -205,10 +205,10 @@
       "url": "https://fontdrop.info/",
       "category": "أدوات الخط والطباعة",
       "category_id": "type-tools",
-      "status": "unreachable",
-      "http": null,
+      "status": "ok",
+      "http": 200,
       "final": "https://fontdrop.info/",
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      "error": null
     },
     {
       "name": "Wudooh",
@@ -855,8 +855,8 @@
       "url": "https://storyset.com/",
       "category": "الرسوم والتوضيحات",
       "category_id": "illustrations",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 502,
       "final": "https://storyset.com/",
       "error": null
     },
@@ -1427,7 +1427,7 @@
       "category_id": "inspiration",
       "status": "ok",
       "http": 200,
-      "final": "https://navbar.gallery/",
+      "final": "https://www.navbar.gallery/",
       "error": null
     },
     {
