@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-13T17:24:22+00:00",
-  "duration_seconds": 107.2,
+  "checked_at": "2026-12-20T09:14:58+00:00",
+  "duration_seconds": 105.3,
   "repo": "almahers/awesome-arabic-design",
   "totals": {
-    "ok": 142,
-    "blocked": 19,
-    "unreachable": 1,
+    "ok": 141,
+    "blocked": 18,
+    "unreachable": 3,
     "broken": 1,
     "total": 163
   },
@@ -345,8 +345,8 @@
       "url": "https://coolors.co/",
       "category": "الألوان والتباين",
       "category_id": "colors",
-      "status": "blocked",
-      "http": 403,
+      "status": "ok",
+      "http": 200,
       "final": "https://coolors.co/",
       "error": null
     },
@@ -695,10 +695,10 @@
       "url": "https://patterninislamicart.com/",
       "category": "الصور والفيديو والصوت",
       "category_id": "media",
-      "status": "ok",
-      "http": 200,
+      "status": "unreachable",
+      "http": null,
       "final": "https://patterninislamicart.com/",
-      "error": null
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "Smithsonian Open Access",
@@ -735,8 +735,8 @@
       "url": "https://kaboompics.com/",
       "category": "الصور والفيديو والصوت",
       "category_id": "media",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 502,
       "final": "https://kaboompics.com/",
       "error": null
     },
@@ -855,8 +855,8 @@
       "url": "https://storyset.com/",
       "category": "الرسوم والتوضيحات",
       "category_id": "illustrations",
-      "status": "broken",
-      "http": 502,
+      "status": "ok",
+      "http": 200,
       "final": "https://storyset.com/",
       "error": null
     },
@@ -1295,10 +1295,10 @@
       "url": "https://mockups-design.com/",
       "category": "الموكبات والعروض",
       "category_id": "mockups",
-      "status": "ok",
-      "http": 200,
+      "status": "unreachable",
+      "http": null,
       "final": "https://mockups-design.com/",
-      "error": null
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "name": "Pixeden",

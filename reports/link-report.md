@@ -1,19 +1,18 @@
 # تقرير فحص الروابط — Link check report
 
-- التاريخ: **2026-12-13T17:24:22+00:00**
-- الإجمالي: **163** · سليم: **142** · محجوب آليًا: **19** · تعذّر الوصول: **1** · مكسور: **1**
+- التاريخ: **2026-12-20T09:14:58+00:00**
+- الإجمالي: **163** · سليم: **141** · محجوب آليًا: **18** · تعذّر الوصول: **3** · مكسور: **1**
 
 ## روابط مكسورة
 
 | القسم | المورد | الرابط | الحالة |
 |---|---|---|---|
-| الرسوم والتوضيحات | Storyset | <https://storyset.com/> | 502 |
+| الصور والفيديو والصوت | Kaboompics | <https://kaboompics.com/> | 502 |
 
 ## محجوب عن الفحص الآلي (يعمل عادة في المتصفح)
 
 | القسم | المورد | الرابط | HTTP |
 |---|---|---|---|
-| الألوان والتباين | Coolors | <https://coolors.co/> | 403 |
 | الصور والفيديو والصوت | Unsplash | <https://unsplash.com/> | 401 |
 | الصور والفيديو والصوت | Pexels | <https://www.pexels.com/> | 403 |
 | الصور والفيديو والصوت | Pixabay | <https://pixabay.com/> | 403 |
@@ -37,5 +36,7 @@
 
 | القسم | المورد | الرابط | الخطأ |
 |---|---|---|---|
+| الصور والفيديو والصوت | Pattern in Islamic Art | <https://patterninislamicart.com/> | URLError: <urlopen error timed out> |
 | أدوات التصميم | Shadows Brumm | <https://shadows.brumm.af/> | URLError: <urlopen error timed out> |
+| الموكبات والعروض | Mockups Design | <https://mockups-design.com/> | URLError: <urlopen error timed out> |
 
