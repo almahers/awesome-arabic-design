@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-20T09:14:58+00:00",
-  "duration_seconds": 105.3,
+  "checked_at": "2026-12-27T10:02:32+00:00",
+  "duration_seconds": 105.5,
   "repo": "almahers/awesome-arabic-design",
   "totals": {
-    "ok": 141,
+    "ok": 143,
     "blocked": 18,
-    "unreachable": 3,
-    "broken": 1,
+    "unreachable": 2,
+    "broken": 0,
     "total": 163
   },
   "items": [
@@ -345,8 +345,8 @@
       "url": "https://coolors.co/",
       "category": "الألوان والتباين",
       "category_id": "colors",
-      "status": "ok",
-      "http": 200,
+      "status": "blocked",
+      "http": 403,
       "final": "https://coolors.co/",
       "error": null
     },
@@ -695,10 +695,10 @@
       "url": "https://patterninislamicart.com/",
       "category": "الصور والفيديو والصوت",
       "category_id": "media",
-      "status": "unreachable",
-      "http": null,
+      "status": "ok",
+      "http": 200,
       "final": "https://patterninislamicart.com/",
-      "error": "URLError: <urlopen error timed out>"
+      "error": null
     },
     {
       "name": "Smithsonian Open Access",
@@ -735,8 +735,8 @@
       "url": "https://kaboompics.com/",
       "category": "الصور والفيديو والصوت",
       "category_id": "media",
-      "status": "broken",
-      "http": 502,
+      "status": "ok",
+      "http": 200,
       "final": "https://kaboompics.com/",
       "error": null
     },
@@ -1295,10 +1295,10 @@
       "url": "https://mockups-design.com/",
       "category": "الموكبات والعروض",
       "category_id": "mockups",
-      "status": "unreachable",
-      "http": null,
+      "status": "ok",
+      "http": 200,
       "final": "https://mockups-design.com/",
-      "error": "URLError: <urlopen error timed out>"
+      "error": null
     },
     {
       "name": "Pixeden",
@@ -1325,10 +1325,10 @@
       "url": "https://www.awwwards.com/",
       "category": "الإلهام",
       "category_id": "inspiration",
-      "status": "blocked",
-      "http": 403,
+      "status": "unreachable",
+      "http": null,
       "final": "https://www.awwwards.com/",
-      "error": null
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "Behance — Arabic Typography",
